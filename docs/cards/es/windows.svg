@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="150" viewBox="0 0 340 150" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="340" height="150" rx="20" fill="#f0602a"/>
+<g transform="translate(26 28)"><path d="M0 6.5 19.5 3.8v19H0zM22 3.4 48 0v22.8H22zM0 25.200h19.500v19L0 41.500zM22 25.200h26V48l-26-3.600z" fill="#1d0d06"/></g>
+<text x="92" y="50" font-size="24" font-weight="700" fill="#1d0d06">Windows</text>
+<text x="92" y="74" font-size="14" fill="#1d0d06" opacity=".8">Windows 10 y 11, 64 bits</text>
+<rect x="24" y="96" width="292" height="36" rx="10" fill="#1d0d06"/>
+<text x="170" y="119.500" text-anchor="middle" font-size="15" font-weight="700" fill="#f0602a">Descargar</text>
+</svg>

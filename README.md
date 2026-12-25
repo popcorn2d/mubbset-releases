@@ -1,0 +1,90 @@
+**English** · [Русский](README.ru.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Português](README.pt.md)
+
+<div align="center">
+
+<img src="docs/icon.png" width="112" alt="">
+
+# Mubbset
+
+**An endless beat machine for Windows and macOS**
+
+20 genres, a groovebox you can edit and a DJ set that never ends. Every beat is composed on your computer, with no samples and no account.
+
+[![version](https://img.shields.io/github/v/release/popcorn2d/mubbset-releases?style=for-the-badge&label=version&color=f0602a)](https://github.com/popcorn2d/mubbset-releases/releases/latest)
+[![downloads](https://img.shields.io/github/downloads/popcorn2d/mubbset-releases/total?style=for-the-badge&label=downloads&color=1d0d06)](https://github.com/popcorn2d/mubbset-releases/releases)
+
+### [⬇️ Download](#download)
+
+<img src="docs/disc.gif" width="640" alt="The disc is the beat itself: a full turn is two bars">
+
+</div>
+
+Press the disc and **Mubbset** starts composing. It writes drums, bass, chords and melody for the genre you picked, then develops them like a song: a build-up, a drop, a break, a hook that comes back. Leave it playing while you work, or open the grid, change any note and take the result to your DAW.
+
+<p align="center">
+  <img src="docs/en/main.png" width="860" alt="The Mubbset window: genres on top, the spinning disc on the right">
+</p>
+
+## Features
+
+|   |   |
+|---|---|
+| 🎛️ **20 genres** | House, techno, drum & bass, garage, trance, phonk, trap, amapiano, dubstep, synthwave, lo-fi, ambient and more |
+| 💬 **Describe it in words** | “Rain, calm” or “hard techno 140, no melody”. Then “darker”, “faster”, “more space” to adjust what is playing |
+| 💿 **The disc is the beat** | You see every hit before it sounds. Drag the disc sideways for a filter sweep, press Drop for a build-up |
+| 🌙 **DJ set** | Moves from genre to genre, or stays in one, for as long as you like. There is a sleep timer too |
+| ✏️ **Edit everything** | Notes, chords, key, swing, sounds and effects of every layer. Lock the parts you like and regenerate the rest |
+| 📦 **Take it with you** | Seamless WAV loop, a full track, separate layers, MIDI for Ableton, FL Studio, Logic and GarageBand |
+| 🧠 **Neural layer** | An optional download of about 3 GB: Magenta RealTime 2 plays your chords and melody. The app checks first whether your computer can run it |
+| 🔄 **Updates itself** | New versions come from this page and install when you agree |
+
+## Free and Plus
+
+The app is free to download. Five genres work in full without paying, the other fifteen play one ready loop so you can hear them. **Mubbset Plus** opens everything. It comes with any paid tier on [Boosty](https://boosty.to/popcorn2d) or a monthly membership on [Ko-fi](https://ko-fi.com/popcorn2d) and covers two computers.
+
+|   | Free | Plus |
+|---|:---:|:---:|
+| House, techno, lo-fi, ambient and trap: everything included | ✅ | ✅ |
+| The other 15 genres: rebuild, edit, export | one loop to try | ✅ |
+
+## Screenshots
+
+| | |
+|---|---|
+| <img src="docs/en/edit.png" alt="The grid with the notes of every layer"> | <img src="docs/en/dark.png" alt="Dark theme"> |
+| The grid with the notes of every layer | Dark theme |
+
+<a name="download"></a>
+
+## Download
+
+<p align="center">
+  <a href="https://github.com/popcorn2d/mubbset-releases/releases/latest/download/Mubbset-Windows-x64-Setup.exe"><img src="docs/cards/en/windows.svg" width="340" alt="Windows: Windows 10 and 11, 64-bit"></a>
+  <a href="https://github.com/popcorn2d/mubbset-releases/releases/latest/download/Mubbset-macOS.dmg"><img src="docs/cards/en/macos.svg" width="340" alt="macOS: Apple silicon and Intel"></a>
+</p>
+
+Click your system. The link always leads to the latest version. Older versions and checksums are on the [releases](https://github.com/popcorn2d/mubbset-releases/releases) page.
+
+### First launch
+
+- **Windows** may show “Windows protected your PC”, because the app has no paid certificate. Click **More info**, then **Run anyway**.
+- **macOS** will say the developer cannot be verified. Open **System Settings → Privacy & Security** and click **Open Anyway**.
+
+## Privacy
+
+Your beats stay on your computer. The app goes online only to look for updates here on GitHub, to download the neural layer if you ask for it, and to check your Plus membership. That check uses the email you enter or your Boosty sign-in, which the server uses once and does not store, plus an anonymous computer number to count two computers.
+
+## Support the project
+
+Mubbset is made in spare time. A coffee or a ⭐ helps it grow.
+
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/popcorn2d)
+[![Boosty](https://img.shields.io/badge/Boosty-F15F2C?style=for-the-badge&logo=boosty&logoColor=white)](https://boosty.to/popcorn2d)
+
+## Feedback
+
+Found a bug or missing a genre? Open an [issue](https://github.com/popcorn2d/mubbset-releases/issues).
+
+---
+
+<sub>This repository holds only ready-to-install builds. Open-source components and their licences: [licenses.txt](licenses.txt). The neural layer is Magenta RealTime 2 by Google LLC, weights under CC BY 4.0. Mubbset is not affiliated with Google.</sub>
