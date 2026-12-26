@@ -33,6 +33,8 @@ Drück auf die Scheibe, und **Mubbset** beginnt zu komponieren. Es schreibt Drum
 | 💬 **Mit Worten beschreiben** | Eine Stimmung, eine Tätigkeit, ein Tempo oder „ohne Melodie“. Mit weiteren Worten passt du an, was gerade läuft |
 | 💿 **Die Scheibe ist der Beat** | Du siehst jeden Schlag, bevor er klingt. Zieh die Scheibe seitlich für den Filter, Drop startet den Aufbau |
 | 🌙 **DJ-Set** | Wechselt von Genre zu Genre oder bleibt bei einem, so lange du willst. Einen Sleep-Timer gibt es auch |
+| ⏯️ **Läuft im Hintergrund** | Schließ das Fenster, und die Musik läuft im Infobereich weiter. Medientasten an Tastatur und Kopfhörer starten, pausieren und springen weiter |
+| 🔗 **Beat teilen** | Schick einen kurzen Code in einem beliebigen Chat. Wer ihn einfügt, hört denselben Beat mit deinen Änderungen |
 | ✏️ **Alles bearbeiten** | Noten, Akkorde, Tonart, Swing, Klänge und Effekte jeder Spur. Sperr, was dir gefällt, und lass den Rest neu spielen |
 | 📦 **Zum Mitnehmen** | Nahtloser WAV-Loop, ganzer Track, einzelne Spuren, MIDI für Ableton, FL Studio, Logic und GarageBand |
 | 🧠 **Neuronale Spur** | Optionaler Download von etwa 3 GB: Magenta RealTime 2 spielt deine Akkorde und Melodie. Vorher prüft die App, ob dein Computer das schafft |

@@ -33,6 +33,8 @@ Press the disc and **Mubbset** starts composing. It writes drums, bass, chords a
 | 💬 **Describe it in words** | “Rain, calm” or “hard techno 140, no melody”. Then “darker”, “faster”, “more space” to adjust what is playing |
 | 💿 **The disc is the beat** | You see every hit before it sounds. Drag the disc sideways for a filter sweep, press Drop for a build-up |
 | 🌙 **DJ set** | Moves from genre to genre, or stays in one, for as long as you like. There is a sleep timer too |
+| ⏯️ **Plays in the background** | Close the window and it keeps going from the tray. Media keys on your keyboard and headphones play, pause and skip |
+| 🔗 **Share a beat** | Send a short code in any chat. A friend pastes it and hears the same beat with your edits |
 | ✏️ **Edit everything** | Notes, chords, key, swing, sounds and effects of every layer. Lock the parts you like and regenerate the rest |
 | 📦 **Take it with you** | Seamless WAV loop, a full track, separate layers, MIDI for Ableton, FL Studio, Logic and GarageBand |
 | 🧠 **Neural layer** | An optional download of about 3 GB: Magenta RealTime 2 plays your chords and melody. The app checks first whether your computer can run it |

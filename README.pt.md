@@ -33,6 +33,8 @@ Aperte o disco e o **Mubbset** começa a compor. Ele escreve bateria, baixo, aco
 | 💬 **Descreva com palavras** | Um clima, uma atividade, um andamento ou “sem melodia”. Depois, com mais palavras, você ajusta o que está tocando |
 | 💿 **O disco é a batida** | Você vê cada batida antes de ouvir. Arraste o disco para o lado para filtrar, aperte Drop para a subida |
 | 🌙 **DJ set** | Passa de um gênero a outro, ou fica em um só, pelo tempo que você quiser. Também há um timer |
+| ⏯️ **Toca em segundo plano** | Feche a janela e a música continua na bandeja. As teclas de mídia do teclado e do fone tocam, pausam e avançam |
+| 🔗 **Compartilhe a batida** | Envie um código curto em qualquer chat. Um amigo cola e ouve a mesma batida com as suas mudanças |
 | ✏️ **Edite tudo** | Notas, acordes, tom, swing, sons e efeitos de cada camada. Trave o que gostou e gere o resto de novo |
 | 📦 **Leve com você** | Loop WAV sem emendas, faixa inteira, camadas separadas, MIDI para Ableton, FL Studio, Logic e GarageBand |
 | 🧠 **Camada neural** | Download opcional de cerca de 3 GB: o Magenta RealTime 2 toca seus acordes e sua melodia. Antes, o app verifica se o seu computador dá conta |

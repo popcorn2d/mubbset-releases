@@ -33,6 +33,8 @@ Pulsa el disco y **Mubbset** empieza a componer. Escribe batería, bajo, acordes
 | 💬 **Descríbelo con palabras** | Un ambiente, una actividad, un tempo o «sin melodía». Después, con más palabras, ajustas lo que suena |
 | 💿 **El disco es el ritmo** | Ves cada golpe antes de oírlo. Arrastra el disco de lado para filtrar, pulsa Drop para la subida |
 | 🌙 **DJ set** | Pasa de un género a otro, o se queda en uno, todo el tiempo que quieras. También hay temporizador |
+| ⏯️ **Suena de fondo** | Cierra la ventana y sigue desde la bandeja. Las teclas multimedia del teclado y los auriculares reproducen, pausan y saltan |
+| 🔗 **Comparte un ritmo** | Envía un código corto por cualquier chat. Tu amigo lo pega y oye el mismo ritmo con tus cambios |
 | ✏️ **Edita todo** | Notas, acordes, tonalidad, swing, sonidos y efectos de cada capa. Bloquea lo que te guste y regenera el resto |
 | 📦 **Llévatelo** | Loop WAV sin cortes, pista completa, capas separadas, MIDI para Ableton, FL Studio, Logic y GarageBand |
 | 🧠 **Capa neuronal** | Descarga opcional de unos 3 GB: Magenta RealTime 2 toca tus acordes y tu melodía. Antes, la app comprueba si tu ordenador puede con ella |
