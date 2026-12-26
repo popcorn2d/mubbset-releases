@@ -62,7 +62,7 @@ The app is free to download. Five genres work in full without paying, the other 
 
 <p align="center">
   <a href="https://github.com/popcorn2d/mubbset-releases/releases/latest/download/Mubbset-Windows-x64-Setup.exe"><img src="docs/cards/en/windows.svg" width="340" alt="Windows: Windows 10 and 11, 64-bit"></a>
-  <a href="https://github.com/popcorn2d/mubbset-releases/releases/latest/download/Mubbset-macOS.dmg"><img src="docs/cards/en/macos.svg" width="340" alt="macOS: Apple silicon and Intel"></a>
+  <a href="https://github.com/popcorn2d/mubbset-releases/releases/latest/download/Mubbset-macOS.dmg"><img src="docs/cards/en/macos.svg" width="340" alt="macOS 12.3 or newer, Apple silicon and Intel"></a>
 </p>
 
 Click your system. The link always leads to the latest version. Older versions and checksums are on the [releases](https://github.com/popcorn2d/mubbset-releases/releases) page.
@@ -74,7 +74,7 @@ Click your system. The link always leads to the latest version. Older versions a
 
 ## Privacy
 
-Your beats stay on your computer. The app goes online only to look for updates here on GitHub, to download the neural layer if you ask for it, and to check your Plus membership. That check uses the email you enter or your Boosty sign-in, which the server uses once and does not store, plus an anonymous computer number to count two computers.
+Without an account your beats stay on your computer, and the app goes online only to look for updates here on GitHub, to download the neural layer if you ask for it, and to check your Plus membership. That check uses the email you enter or your Boosty sign-in, which the server uses once and does not store, plus an anonymous computer number to count two computers. A Mubbset account is optional. If you sign in, we store your email and your listening statistics (how long, which genres and modes, time of day, buttons pressed, system, language and version) in a database in the EU. You and the author can see them, and you can turn them off or erase them in the app. The account also keeps a copy of your settings, saved beats, likes and tastes, so that they come back on another computer. The app shows it only to you and it can be switched off. Deleting the account erases all of this.
 
 ## Support the project
 

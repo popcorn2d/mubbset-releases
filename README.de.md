@@ -62,7 +62,7 @@ Der Download ist kostenlos. Fünf Genres funktionieren ohne Bezahlung vollständ
 
 <p align="center">
   <a href="https://github.com/popcorn2d/mubbset-releases/releases/latest/download/Mubbset-Windows-x64-Setup.exe"><img src="docs/cards/de/windows.svg" width="340" alt="Windows: Windows 10 und 11, 64 Bit"></a>
-  <a href="https://github.com/popcorn2d/mubbset-releases/releases/latest/download/Mubbset-macOS.dmg"><img src="docs/cards/de/macos.svg" width="340" alt="macOS: Apple-Chip und Intel"></a>
+  <a href="https://github.com/popcorn2d/mubbset-releases/releases/latest/download/Mubbset-macOS.dmg"><img src="docs/cards/de/macos.svg" width="340" alt="macOS ab 12.3, Apple-Chip und Intel"></a>
 </p>
 
 Klick auf dein System. Der Link führt immer zur neuesten Version. Ältere Versionen und Prüfsummen findest du unter [Releases](https://github.com/popcorn2d/mubbset-releases/releases).
@@ -74,7 +74,7 @@ Klick auf dein System. Der Link führt immer zur neuesten Version. Ältere Versi
 
 ## Datenschutz
 
-Deine Beats bleiben auf deinem Computer. Online geht die App nur, um hier auf GitHub nach Updates zu suchen, um die neuronale Spur zu laden, wenn du sie willst, und um deine Plus-Mitgliedschaft zu prüfen. Dafür nutzt sie die eingegebene E-Mail oder deine Boosty-Anmeldung, die der Server einmal verwendet und nicht speichert, und eine anonyme Computernummer, um zwei Computer zu zählen.
+Ohne Konto bleiben deine Beats auf deinem Computer, und die App geht nur online, um hier auf GitHub nach Updates zu suchen, um die neuronale Spur zu laden, wenn du sie willst, und um deine Plus-Mitgliedschaft zu prüfen. Dafür nutzt sie die eingegebene E-Mail oder deine Boosty-Anmeldung, die der Server einmal verwendet und nicht speichert, und eine anonyme Computernummer, um zwei Computer zu zählen. Ein Mubbset-Konto ist freiwillig. Wenn du dich anmeldest, speichern wir deine E-Mail und deine Hörstatistik (wie lange, welche Genres und Modi, Tageszeit, gedrückte Tasten, System, Sprache und Version) in einer Datenbank in der EU. Du und der Autor könnt sie sehen, und du kannst sie in der App ausschalten oder leeren. Im Konto liegt auch eine Kopie deiner Einstellungen, gesicherten Beats, Likes und deines Geschmacks, damit sie auf einem anderen Computer wieder da sind. Die App zeigt sie nur dir, und du kannst sie ausschalten. Mit dem Konto wird alles gelöscht.
 
 ## Projekt unterstützen
 

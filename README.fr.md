@@ -62,7 +62,7 @@ L’app se télécharge gratuitement. Cinq genres sont complets sans payer, les 
 
 <p align="center">
   <a href="https://github.com/popcorn2d/mubbset-releases/releases/latest/download/Mubbset-Windows-x64-Setup.exe"><img src="docs/cards/fr/windows.svg" width="340" alt="Windows: Windows 10 et 11, 64 bits"></a>
-  <a href="https://github.com/popcorn2d/mubbset-releases/releases/latest/download/Mubbset-macOS.dmg"><img src="docs/cards/fr/macos.svg" width="340" alt="macOS: Puce Apple et Intel"></a>
+  <a href="https://github.com/popcorn2d/mubbset-releases/releases/latest/download/Mubbset-macOS.dmg"><img src="docs/cards/fr/macos.svg" width="340" alt="macOS 12.3 ou plus récent, puce Apple et Intel"></a>
 </p>
 
 Cliquez sur votre système. Le lien mène toujours à la dernière version. Les anciennes versions et les sommes de contrôle sont dans les [releases](https://github.com/popcorn2d/mubbset-releases/releases).
@@ -74,7 +74,7 @@ Cliquez sur votre système. Le lien mène toujours à la dernière version. Les 
 
 ## Vie privée
 
-Vos beats restent sur votre ordinateur. L’app ne se connecte que pour chercher les mises à jour ici, sur GitHub, pour télécharger la couche neuronale si vous la demandez et pour vérifier votre abonnement Plus. Elle utilise pour cela l’e-mail saisi ou votre connexion Boosty, que le serveur emploie une seule fois sans la conserver, et un numéro d’ordinateur anonyme pour compter deux ordinateurs.
+Sans compte, vos beats restent sur votre ordinateur et l’app ne se connecte que pour chercher les mises à jour ici, sur GitHub, pour télécharger la couche neuronale si vous la demandez et pour vérifier votre abonnement Plus. Elle utilise pour cela l’e-mail saisi ou votre connexion Boosty, que le serveur emploie une seule fois sans la conserver, et un numéro d’ordinateur anonyme pour compter deux ordinateurs. Le compte Mubbset est facultatif. Si vous vous connectez, nous gardons votre e-mail et vos statistiques d’écoute (durée, genres et modes, moment de la journée, boutons utilisés, système, langue et version) dans une base de données située dans l’UE. Vous et l’auteur pouvez les voir, et vous pouvez les désactiver ou les effacer dans l’app. Le compte garde aussi une copie de vos réglages, beats gardés, j’aime et goûts, pour les retrouver sur un autre ordinateur. L’app ne la montre qu’à vous et vous pouvez la désactiver. Supprimer le compte efface tout.
 
 ## Soutenir le projet
 

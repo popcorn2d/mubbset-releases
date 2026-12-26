@@ -62,7 +62,7 @@ La app se descarga gratis. Cinco géneros funcionan completos sin pagar y los ot
 
 <p align="center">
   <a href="https://github.com/popcorn2d/mubbset-releases/releases/latest/download/Mubbset-Windows-x64-Setup.exe"><img src="docs/cards/es/windows.svg" width="340" alt="Windows: Windows 10 y 11, 64 bits"></a>
-  <a href="https://github.com/popcorn2d/mubbset-releases/releases/latest/download/Mubbset-macOS.dmg"><img src="docs/cards/es/macos.svg" width="340" alt="macOS: Apple silicon e Intel"></a>
+  <a href="https://github.com/popcorn2d/mubbset-releases/releases/latest/download/Mubbset-macOS.dmg"><img src="docs/cards/es/macos.svg" width="340" alt="macOS 12.3 o posterior, Apple silicon e Intel"></a>
 </p>
 
 Haz clic en tu sistema. El enlace siempre lleva a la última versión. Las versiones anteriores y las sumas de verificación están en [releases](https://github.com/popcorn2d/mubbset-releases/releases).
@@ -74,7 +74,7 @@ Haz clic en tu sistema. El enlace siempre lleva a la última versión. Las versi
 
 ## Privacidad
 
-Tus ritmos se quedan en tu ordenador. La app solo se conecta para buscar actualizaciones aquí, en GitHub, para descargar la capa neuronal si la pides y para comprobar tu suscripción Plus. Para ello usa el correo que escribas o tu sesión de Boosty, que el servidor usa una vez y no guarda, y un número anónimo del ordenador para contar hasta dos.
+Sin cuenta, tus ritmos se quedan en tu ordenador y la app solo se conecta para buscar actualizaciones aquí, en GitHub, para descargar la capa neuronal si la pides y para comprobar tu suscripción Plus. Para ello usa el correo que escribas o tu sesión de Boosty, que el servidor usa una vez y no guarda, y un número anónimo del ordenador para contar hasta dos. La cuenta de Mubbset es opcional. Si entras, guardamos tu correo y tus estadísticas de escucha (cuánto, qué géneros y modos, hora del día, botones pulsados, sistema, idioma y versión) en una base de datos en la UE. Las veis tú y el autor, y puedes desactivarlas o borrarlas en la app. La cuenta guarda también una copia de tus ajustes, ritmos guardados, me gusta y gustos, para que vuelvan en otro ordenador. La app solo te la muestra a ti y puedes desactivarla. Al eliminar la cuenta se borra todo.
 
 ## Apoya el proyecto
 

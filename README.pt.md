@@ -62,7 +62,7 @@ O app é gratuito para baixar. Cinco gêneros funcionam por completo sem pagar, 
 
 <p align="center">
   <a href="https://github.com/popcorn2d/mubbset-releases/releases/latest/download/Mubbset-Windows-x64-Setup.exe"><img src="docs/cards/pt/windows.svg" width="340" alt="Windows: Windows 10 e 11, 64 bits"></a>
-  <a href="https://github.com/popcorn2d/mubbset-releases/releases/latest/download/Mubbset-macOS.dmg"><img src="docs/cards/pt/macos.svg" width="340" alt="macOS: Apple silicon e Intel"></a>
+  <a href="https://github.com/popcorn2d/mubbset-releases/releases/latest/download/Mubbset-macOS.dmg"><img src="docs/cards/pt/macos.svg" width="340" alt="macOS 12.3 ou mais recente, Apple silicon e Intel"></a>
 </p>
 
 Clique no seu sistema. O link sempre leva à versão mais recente. Versões anteriores e somas de verificação estão em [releases](https://github.com/popcorn2d/mubbset-releases/releases).
@@ -74,7 +74,7 @@ Clique no seu sistema. O link sempre leva à versão mais recente. Versões ante
 
 ## Privacidade
 
-Suas batidas ficam no seu computador. O app só acessa a internet para procurar atualizações aqui no GitHub, para baixar a camada neural, se você pedir, e para verificar sua assinatura Plus. Para isso ele usa o e-mail informado ou seu login do Boosty, que o servidor usa uma vez e não guarda, e um número anônimo do computador para contar dois computadores.
+Sem conta, suas batidas ficam no seu computador e o app só acessa a internet para procurar atualizações aqui no GitHub, para baixar a camada neural, se você pedir, e para verificar sua assinatura Plus. Para isso ele usa o e-mail informado ou seu login do Boosty, que o servidor usa uma vez e não guarda, e um número anônimo do computador para contar dois computadores. A conta do Mubbset é opcional. Se você entrar, guardamos seu e-mail e suas estatísticas de escuta (quanto tempo, quais gêneros e modos, hora do dia, botões apertados, sistema, idioma e versão) em um banco de dados na UE. Você e o autor podem vê-las, e dá para desligar ou apagar no app. A conta também guarda uma cópia dos seus ajustes, batidas salvas, curtidas e gostos, para que voltem em outro computador. O app só a mostra a você e dá para desligá-la. Excluir a conta apaga tudo.
 
 ## Apoie o projeto
 
