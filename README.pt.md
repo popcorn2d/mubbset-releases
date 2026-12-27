@@ -37,7 +37,8 @@ Aperte o disco e o **Mubbset** começa a compor. Ele escreve bateria, baixo, aco
 | 🔗 **Compartilhe a batida** | Envie um código curto em qualquer chat. Um amigo cola e ouve a mesma batida com as suas mudanças |
 | ✏️ **Edite tudo** | Notas, acordes, tom, swing, sons e efeitos de cada camada. Trave o que gostou e gere o resto de novo |
 | 📦 **Leve com você** | Loop WAV sem emendas, faixa inteira, camadas separadas, MIDI para Ableton, FL Studio, Logic e GarageBand |
-| 🎨 **A batida desenha o fundo** | Seis desenhos feitos das notas da batida, que se movem com o som. Escolha um e ajuste o brilho e o tamanho nas configurações |
+| 🎯 **Aprende o seu gosto** | Diga qual de duas batidas você prefere, e as próximas serão parecidas. Ou arraste o disco: mais pesado, mais calmo, mais escuro ou mais claro com a música tocando |
+| 🎨 **A batida desenha o fundo** | Seis desenhos feitos das notas da batida, que se movem com o som, ou um seu, montado nas configurações |
 | 🎻 **Instrumentos ao vivo** | Download opcional de cerca de 2 GB: a rede neural Magenta RealTime 2 toca as notas da sua batida com som ao vivo. Liga e desliga com a música tocando. Antes, o app verifica se o seu computador dá conta |
 | 🔄 **Atualiza sozinho** | As novas versões vêm desta página e são instaladas com um clique ou sozinhas, quando você sai do programa |
 
