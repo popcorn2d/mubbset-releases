@@ -37,7 +37,7 @@ Appuyez sur le disque et **Mubbset** se met à composer. Il écrit la batterie, 
 | 🔗 **Partager un beat** | Envoyez un code court dans n’importe quel chat. Un ami le colle et entend le même beat avec vos retouches |
 | ✏️ **Tout se modifie** | Notes, accords, tonalité, swing, sons et effets de chaque piste. Verrouillez ce qui vous plaît et régénérez le reste |
 | 📦 **À emporter** | Boucle WAV sans coupure, morceau entier, pistes séparées, MIDI pour Ableton, FL Studio, Logic et GarageBand |
-| 🎤 **Voix** | Téléchargement facultatif d’environ 2 Go : le réseau de neurones Magenta RealTime 2 chante et joue sur votre beat. S’active et se coupe pendant la musique. L’app vérifie d’abord si votre ordinateur en est capable |
+| 🎻 **Instruments live** | Téléchargement facultatif d’environ 2 Go : le réseau de neurones Magenta RealTime 2 joue les notes de votre beat avec un son live. S’active et se coupe pendant la musique. L’app vérifie d’abord si votre ordinateur en est capable |
 | 🔄 **Se met à jour** | Les nouvelles versions viennent de cette page et s’installent en un clic, ou toutes seules quand vous quittez le programme |
 
 ## Gratuit et Plus

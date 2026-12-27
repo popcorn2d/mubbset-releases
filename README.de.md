@@ -37,7 +37,7 @@ Drück auf die Scheibe, und **Mubbset** beginnt zu komponieren. Es schreibt Drum
 | 🔗 **Beat teilen** | Schick einen kurzen Code in einem beliebigen Chat. Wer ihn einfügt, hört denselben Beat mit deinen Änderungen |
 | ✏️ **Alles bearbeiten** | Noten, Akkorde, Tonart, Swing, Klänge und Effekte jeder Spur. Sperr, was dir gefällt, und lass den Rest neu spielen |
 | 📦 **Zum Mitnehmen** | Nahtloser WAV-Loop, ganzer Track, einzelne Spuren, MIDI für Ableton, FL Studio, Logic und GarageBand |
-| 🎤 **Gesang** | Optionaler Download von etwa 2 GB: Das neuronale Netz Magenta RealTime 2 singt und spielt zu deinem Beat. Lässt sich während der Musik ein- und ausschalten. Vorher prüft die App, ob dein Computer das schafft |
+| 🎻 **Live-Instrumente** | Optionaler Download von etwa 2 GB: Das neuronale Netz Magenta RealTime 2 spielt die Noten deines Beats mit Live-Klang. Lässt sich während der Musik ein- und ausschalten. Vorher prüft die App, ob dein Computer das schafft |
 | 🔄 **Hält sich aktuell** | Neue Versionen kommen von dieser Seite und werden per Klick installiert oder von selbst, wenn du das Programm beendest |
 
 ## Kostenlos und Plus
