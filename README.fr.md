@@ -31,7 +31,7 @@ Appuyez sur le disque et **Mubbset** se met à composer. Il écrit la batterie, 
 |---|---|
 | 🎛️ **20 genres** | House, techno, drum & bass, garage, trance, phonk, trap, amapiano, dubstep, synthwave, lo-fi, ambient et d’autres |
 | 💬 **Décrivez avec des mots** | Une ambiance, une activité, un tempo ou « sans mélodie ». D’autres mots ajustent ensuite ce qui joue |
-| 💿 **Le disque est le beat** | Vous voyez chaque coup avant de l’entendre. Tirez le disque sur le côté pour filtrer, Drop lance la montée |
+| 💿 **Le disque est le beat** | Vous voyez chaque coup avant de l’entendre. Tirez le disque sur le côté pour filtrer, Décollage lance la montée |
 | 🌙 **DJ set** | Passe d’un genre à l’autre, ou reste dans un seul, aussi longtemps que vous voulez. Il y a aussi une minuterie |
 | ⏯️ **Joue en arrière-plan** | Fermez la fenêtre, la musique continue depuis la zone de notification. Les touches multimédia du clavier et du casque lancent, mettent en pause et passent au suivant |
 | 🔗 **Partager un beat** | Envoyez un code court dans n’importe quel chat. Un ami le colle et entend le même beat avec vos retouches |

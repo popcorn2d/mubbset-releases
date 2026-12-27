@@ -31,7 +31,7 @@ Aperte o disco e o **Mubbset** começa a compor. Ele escreve bateria, baixo, aco
 |---|---|
 | 🎛️ **20 gêneros** | House, techno, drum & bass, garage, trance, phonk, trap, amapiano, dubstep, synthwave, lo-fi, ambient e mais |
 | 💬 **Descreva com palavras** | Um clima, uma atividade, um andamento ou “sem melodia”. Depois, com mais palavras, você ajusta o que está tocando |
-| 💿 **O disco é a batida** | Você vê cada batida antes de ouvir. Arraste o disco para o lado para filtrar, aperte Drop para a subida |
+| 💿 **O disco é a batida** | Você vê cada batida antes de ouvir. Arraste o disco para o lado para filtrar, aperte Decolagem para a subida |
 | 🌙 **DJ set** | Passa de um gênero a outro, ou fica em um só, pelo tempo que você quiser. Também há um timer |
 | ⏯️ **Toca em segundo plano** | Feche a janela e a música continua na bandeja. As teclas de mídia do teclado e do fone tocam, pausam e avançam |
 | 🔗 **Compartilhe a batida** | Envie um código curto em qualquer chat. Um amigo cola e ouve a mesma batida com as suas mudanças |
