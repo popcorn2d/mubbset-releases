@@ -37,6 +37,7 @@ Press the disc and **Mubbset** starts composing. It writes drums, bass, chords a
 | 🔗 **Share a beat** | Send a short code in any chat. A friend pastes it and hears the same beat with your edits |
 | ✏️ **Edit everything** | Notes, chords, key, swing, sounds and effects of every layer. Lock the parts you like and regenerate the rest |
 | 📦 **Take it with you** | Seamless WAV loop, a full track, separate layers, MIDI for Ableton, FL Studio, Logic and GarageBand |
+| 🎨 **The beat draws the background** | Six pictures made of the notes of the beat, moving with its sound. Choose one and set its brightness and size in Settings |
 | 🎻 **Live instruments** | An optional download of about 2 GB: a neural network, Magenta RealTime 2, plays the notes of your beat with a live sound. Switch it on and off as the music plays. The app checks first whether your computer can run it |
 | 🔄 **Updates itself** | New versions come from this page and install with one click, or on their own when you quit |
 

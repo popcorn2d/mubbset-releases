@@ -37,6 +37,7 @@ Pulsa el disco y **Mubbset** empieza a componer. Escribe batería, bajo, acordes
 | 🔗 **Comparte un ritmo** | Envía un código corto por cualquier chat. Tu amigo lo pega y oye el mismo ritmo con tus cambios |
 | ✏️ **Edita todo** | Notas, acordes, tonalidad, swing, sonidos y efectos de cada capa. Bloquea lo que te guste y regenera el resto |
 | 📦 **Llévatelo** | Loop WAV sin cortes, pista completa, capas separadas, MIDI para Ableton, FL Studio, Logic y GarageBand |
+| 🎨 **El ritmo dibuja el fondo** | Seis dibujos hechos con las notas de tu ritmo, que se mueven con su sonido. Elige uno y ajusta el brillo y el tamaño en Ajustes |
 | 🎻 **Instrumentos en vivo** | Descarga opcional de unos 2 GB: la red neuronal Magenta RealTime 2 toca las notas de tu ritmo con sonido en vivo. Se activa y se apaga mientras suena la música. Antes, la app comprueba si tu ordenador puede con ella |
 | 🔄 **Se actualiza sola** | Las versiones nuevas llegan desde esta página y se instalan con un clic o solas, al salir del programa |
 
