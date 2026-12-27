@@ -8,7 +8,7 @@
 
 **Une machine à beats sans fin pour Windows et macOS**
 
-20 genres, une groovebox modifiable et un DJ set qui ne s’arrête jamais. Chaque beat est composé sur votre ordinateur, sans samples ni compte.
+20 genres, une groovebox modifiable et un DJ set qui ne s’arrête jamais. Chaque beat est composé sur votre ordinateur, sans créer de compte.
 
 [![version](https://img.shields.io/github/v/release/popcorn2d/mubbset-releases?style=for-the-badge&label=version&color=f0602a)](https://github.com/popcorn2d/mubbset-releases/releases/latest)
 [![téléchargements](https://img.shields.io/github/downloads/popcorn2d/mubbset-releases/total?style=for-the-badge&label=t%C3%A9l%C3%A9chargements&color=1d0d06)](https://github.com/popcorn2d/mubbset-releases/releases)
@@ -31,11 +31,13 @@ Appuyez sur le disque et **Mubbset** se met à composer. Il écrit la batterie, 
 |---|---|
 | 🎛️ **20 genres** | House, techno, drum & bass, garage, trance, phonk, trap, amapiano, dubstep, synthwave, lo-fi, ambient et d’autres |
 | 💬 **Décrivez avec des mots** | Une ambiance, une activité, un tempo ou « sans mélodie ». D’autres mots ajustent ensuite ce qui joue |
+| 🎤 **Fredonnez-le** | Maintenez le micro et fredonnez une mélodie ou faites du beatbox : boum, ka, ts. Cela devient un beat de votre genre, que vous corrigez de la même façon, sur la musique. À l’essai |
 | 💿 **Le disque est le beat** | Vous voyez chaque coup avant de l’entendre. Tirez le disque sur le côté pour filtrer, Décollage lance la montée |
 | 🌙 **DJ set** | Passe d’un genre à l’autre, ou reste dans un seul, aussi longtemps que vous voulez. Il y a aussi une minuterie |
 | ⏯️ **Joue en arrière-plan** | Fermez la fenêtre, la musique continue depuis la zone de notification. Les touches multimédia du clavier et du casque lancent, mettent en pause et passent au suivant |
 | 🔗 **Partager un beat** | Envoyez un code court dans n’importe quel chat. Un ami le colle et entend le même beat avec vos retouches |
 | ✏️ **Tout se modifie** | Notes, accords, tonalité, swing, sons et effets de chaque piste. Verrouillez ce qui vous plaît et régénérez le reste |
+| 🎙️ **Du rap sur le beat** | En trap, drill et phonk, une voix rappe nos propres phrases au sommet et dans la partie principale. Changez de phrase, baissez-la ou coupez-la |
 | 📦 **À emporter** | Boucle WAV sans coupure, morceau entier, pistes séparées, MIDI pour Ableton, FL Studio, Logic et GarageBand |
 | 🎯 **Apprend vos goûts** | Dites lequel de deux beats vous plaît le plus, et les suivants lui ressembleront. Ou tirez le disque : plus dur, plus calme, plus sombre ou plus clair pendant la musique |
 | 🎨 **Le beat dessine le fond** | Six dessins faits des notes du beat, qui bougent avec le son, ou le vôtre, à composer dans les réglages |
@@ -76,7 +78,7 @@ Cliquez sur votre système. Le lien mène toujours à la dernière version. Les 
 
 ## Vie privée
 
-Sans compte, vos beats restent sur votre ordinateur et l’app ne se connecte que pour chercher les mises à jour ici, sur GitHub, pour télécharger la couche neuronale si vous la demandez et pour vérifier votre abonnement Plus. Elle utilise pour cela l’e-mail saisi ou votre connexion Boosty, que le serveur emploie une seule fois sans la conserver, et un numéro d’ordinateur anonyme pour compter deux ordinateurs. Le compte Mubbset est facultatif. Si vous vous connectez, nous gardons votre e-mail et vos statistiques d’écoute (durée, genres et modes, moment de la journée, boutons utilisés, système, langue et version) dans une base de données située dans l’UE. Vous et l’auteur pouvez les voir, et vous pouvez les désactiver ou les effacer dans l’app. Le compte garde aussi une copie de vos réglages, beats gardés, j’aime et goûts, pour les retrouver sur un autre ordinateur. L’app ne la montre qu’à vous et vous pouvez la désactiver. Supprimer le compte efface tout.
+Le micro ne s’allume que pendant que vous fredonnez un beat, et cet enregistrement ne quitte pas votre ordinateur. Sans compte, vos beats restent sur votre ordinateur et l’app ne se connecte que pour chercher les mises à jour ici, sur GitHub, pour télécharger la couche neuronale si vous la demandez et pour vérifier votre abonnement Plus. Elle utilise pour cela l’e-mail saisi ou votre connexion Boosty, que le serveur emploie une seule fois sans la conserver, et un numéro d’ordinateur anonyme pour compter deux ordinateurs. Le compte Mubbset est facultatif. Si vous vous connectez, nous gardons votre e-mail et vos statistiques d’écoute (durée, genres et modes, moment de la journée, boutons utilisés, système, langue et version) dans une base de données située dans l’UE. Vous et l’auteur pouvez les voir, et vous pouvez les désactiver ou les effacer dans l’app. Le compte garde aussi une copie de vos réglages, beats gardés, j’aime et goûts, pour les retrouver sur un autre ordinateur. L’app ne la montre qu’à vous et vous pouvez la désactiver. Supprimer le compte efface tout.
 
 ## Soutenir le projet
 

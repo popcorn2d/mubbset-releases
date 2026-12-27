@@ -8,7 +8,7 @@
 
 **Una máquina de ritmos sin fin para Windows y macOS**
 
-20 géneros, una groovebox que puedes editar y un DJ set que nunca termina. Cada ritmo se compone en tu ordenador, sin samples ni cuentas.
+20 géneros, una groovebox que puedes editar y un DJ set que nunca termina. Cada ritmo se compone en tu ordenador, sin crear una cuenta.
 
 [![versión](https://img.shields.io/github/v/release/popcorn2d/mubbset-releases?style=for-the-badge&label=versi%C3%B3n&color=f0602a)](https://github.com/popcorn2d/mubbset-releases/releases/latest)
 [![descargas](https://img.shields.io/github/downloads/popcorn2d/mubbset-releases/total?style=for-the-badge&label=descargas&color=1d0d06)](https://github.com/popcorn2d/mubbset-releases/releases)
@@ -31,11 +31,13 @@ Pulsa el disco y **Mubbset** empieza a componer. Escribe batería, bajo, acordes
 |---|---|
 | 🎛️ **20 géneros** | House, techno, drum & bass, garage, trance, phonk, trap, amapiano, dubstep, synthwave, lo-fi, ambient y más |
 | 💬 **Descríbelo con palabras** | Un ambiente, una actividad, un tempo o «sin melodía». Después, con más palabras, ajustas lo que suena |
+| 🎤 **Tararéalo** | Mantén pulsado el micrófono y tararea una melodía o haz beatbox: bum, ca, ts. Se convierte en un ritmo de tu género, y puedes corregirlo igual, encima de la música. Función de prueba |
 | 💿 **El disco es el ritmo** | Ves cada golpe antes de oírlo. Arrastra el disco de lado para filtrar, pulsa Despegue para la subida |
 | 🌙 **DJ set** | Pasa de un género a otro, o se queda en uno, todo el tiempo que quieras. También hay temporizador |
 | ⏯️ **Suena de fondo** | Cierra la ventana y sigue desde la bandeja. Las teclas multimedia del teclado y los auriculares reproducen, pausan y saltan |
 | 🔗 **Comparte un ritmo** | Envía un código corto por cualquier chat. Tu amigo lo pega y oye el mismo ritmo con tus cambios |
 | ✏️ **Edita todo** | Notas, acordes, tonalidad, swing, sonidos y efectos de cada capa. Bloquea lo que te guste y regenera el resto |
+| 🎙️ **Rap sobre el ritmo** | En trap, drill y phonk una voz rapea frases propias en el punto más alto y en la parte principal. Puedes cambiar la frase, bajarla o apagarla |
 | 📦 **Llévatelo** | Loop WAV sin cortes, pista completa, capas separadas, MIDI para Ableton, FL Studio, Logic y GarageBand |
 | 🎯 **Aprende tu gusto** | Di cuál de dos ritmos te gusta más y los siguientes se le parecerán. O arrastra el disco: más duro, más tranquilo, más oscuro o más claro mientras suena |
 | 🎨 **El ritmo dibuja el fondo** | Seis dibujos hechos con las notas de tu ritmo, que se mueven con su sonido, o uno propio que montas en Ajustes |
@@ -76,7 +78,7 @@ Haz clic en tu sistema. El enlace siempre lleva a la última versión. Las versi
 
 ## Privacidad
 
-Sin cuenta, tus ritmos se quedan en tu ordenador y la app solo se conecta para buscar actualizaciones aquí, en GitHub, para descargar la capa neuronal si la pides y para comprobar tu suscripción Plus. Para ello usa el correo que escribas o tu sesión de Boosty, que el servidor usa una vez y no guarda, y un número anónimo del ordenador para contar hasta dos. La cuenta de Mubbset es opcional. Si entras, guardamos tu correo y tus estadísticas de escucha (cuánto, qué géneros y modos, hora del día, botones pulsados, sistema, idioma y versión) en una base de datos en la UE. Las veis tú y el autor, y puedes desactivarlas o borrarlas en la app. La cuenta guarda también una copia de tus ajustes, ritmos guardados, me gusta y gustos, para que vuelvan en otro ordenador. La app solo te la muestra a ti y puedes desactivarla. Al eliminar la cuenta se borra todo.
+El micrófono se enciende solo mientras tarareas un ritmo, y esa grabación no sale de tu ordenador. Sin cuenta, tus ritmos se quedan en tu ordenador y la app solo se conecta para buscar actualizaciones aquí, en GitHub, para descargar la capa neuronal si la pides y para comprobar tu suscripción Plus. Para ello usa el correo que escribas o tu sesión de Boosty, que el servidor usa una vez y no guarda, y un número anónimo del ordenador para contar hasta dos. La cuenta de Mubbset es opcional. Si entras, guardamos tu correo y tus estadísticas de escucha (cuánto, qué géneros y modos, hora del día, botones pulsados, sistema, idioma y versión) en una base de datos en la UE. Las veis tú y el autor, y puedes desactivarlas o borrarlas en la app. La cuenta guarda también una copia de tus ajustes, ritmos guardados, me gusta y gustos, para que vuelvan en otro ordenador. La app solo te la muestra a ti y puedes desactivarla. Al eliminar la cuenta se borra todo.
 
 ## Apoya el proyecto
 

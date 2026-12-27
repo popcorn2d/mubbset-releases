@@ -8,7 +8,7 @@
 
 **An endless beat machine for Windows and macOS**
 
-20 genres, a groovebox you can edit and a DJ set that never ends. Every beat is composed on your computer, with no samples and no account.
+20 genres, a groovebox you can edit and a DJ set that never ends. Every beat is composed on your computer, with no account needed.
 
 [![version](https://img.shields.io/github/v/release/popcorn2d/mubbset-releases?style=for-the-badge&label=version&color=f0602a)](https://github.com/popcorn2d/mubbset-releases/releases/latest)
 [![downloads](https://img.shields.io/github/downloads/popcorn2d/mubbset-releases/total?style=for-the-badge&label=downloads&color=1d0d06)](https://github.com/popcorn2d/mubbset-releases/releases)
@@ -31,11 +31,13 @@ Press the disc and **Mubbset** starts composing. It writes drums, bass, chords a
 |---|---|
 | 🎛️ **20 genres** | House, techno, drum & bass, garage, trance, phonk, trap, amapiano, dubstep, synthwave, lo-fi, ambient and more |
 | 💬 **Describe it in words** | “Rain, calm” or “hard techno 140, no melody”. Then “darker”, “faster”, “more space” to adjust what is playing |
+| 🎤 **Hum it** | Hold the microphone and hum a tune or beatbox: boom, ka, ts. It becomes a beat in your genre. Then fix it the same way, over the music. An experiment |
 | 💿 **The disc is the beat** | You see every hit before it sounds. Drag the disc sideways for a filter sweep, press Lift-off for a build-up |
 | 🌙 **DJ set** | Moves from genre to genre, or stays in one, for as long as you like. There is a sleep timer too |
 | ⏯️ **Plays in the background** | Close the window and it keeps going from the tray. Media keys on your keyboard and headphones play, pause and skip |
 | 🔗 **Share a beat** | Send a short code in any chat. A friend pastes it and hears the same beat with your edits |
 | ✏️ **Edit everything** | Notes, chords, key, swing, sounds and effects of every layer. Lock the parts you like and regenerate the rest |
+| 🎙️ **Rap over the beat** | In trap, drill and phonk a voice reads our own lines at the peak and in the main part. Pick another line, turn it down or switch it off |
 | 📦 **Take it with you** | Seamless WAV loop, a full track, separate layers, MIDI for Ableton, FL Studio, Logic and GarageBand |
 | 🎯 **Learns your taste** | Say which of two beats you like more, and the next ones lean your way. Or drag the disc: harder, calmer, darker or brighter while the music plays |
 | 🎨 **The beat draws the background** | Six pictures made of the notes of the beat, moving with its sound, or your own one that you put together in Settings |
@@ -76,7 +78,7 @@ Click your system. The link always leads to the latest version. Older versions a
 
 ## Privacy
 
-Without an account your beats stay on your computer, and the app goes online only to look for updates here on GitHub, to download the neural layer if you ask for it, and to check your Plus membership. That check uses the email you enter or your Boosty sign-in, which the server uses once and does not store, plus an anonymous computer number to count two computers. A Mubbset account is optional. If you sign in, we store your email and your listening statistics (how long, which genres and modes, time of day, buttons pressed, system, language and version) in a database in the EU. You and the author can see them, and you can turn them off or erase them in the app. The account also keeps a copy of your settings, saved beats, likes and tastes, so that they come back on another computer. The app shows it only to you and it can be switched off. Deleting the account erases all of this.
+The microphone turns on only while you hum a beat, and that recording never leaves your computer. Without an account your beats stay on your computer, and the app goes online only to look for updates here on GitHub, to download the neural layer if you ask for it, and to check your Plus membership. That check uses the email you enter or your Boosty sign-in, which the server uses once and does not store, plus an anonymous computer number to count two computers. A Mubbset account is optional. If you sign in, we store your email and your listening statistics (how long, which genres and modes, time of day, buttons pressed, system, language and version) in a database in the EU. You and the author can see them, and you can turn them off or erase them in the app. The account also keeps a copy of your settings, saved beats, likes and tastes, so that they come back on another computer. The app shows it only to you and it can be switched off. Deleting the account erases all of this.
 
 ## Support the project
 
