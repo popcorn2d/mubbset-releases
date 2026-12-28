@@ -13,9 +13,9 @@
 [![versión](https://img.shields.io/github/v/release/popcorn2d/mubbset-releases?style=for-the-badge&label=versi%C3%B3n&color=f0602a)](https://github.com/popcorn2d/mubbset-releases/releases/latest)
 [![descargas](https://img.shields.io/github/downloads/popcorn2d/mubbset-releases/total?style=for-the-badge&label=descargas&color=1d0d06)](https://github.com/popcorn2d/mubbset-releases/releases)
 
-### [⬇️ Descargar](#download)
+### [⬇️ Descargar](#download) · [▶️ Escuchar en el navegador](https://mubbset.silzalab.com/es)
 
-<img src="docs/disc.gif" width="640" alt="El disco es el propio ritmo: una vuelta son dos compases">
+<a href="https://mubbset.silzalab.com/es"><img src="docs/disc.gif" width="640" alt="El disco es el propio ritmo: una vuelta son dos compases"></a>
 
 </div>
 
@@ -58,6 +58,10 @@ La app se descarga gratis. Cinco géneros funcionan completos sin pagar y los ot
 |---|:---:|:---:|
 | House, techno, lo-fi, ambient y trap: todo incluido | ✅ | ✅ |
 | Los otros 15 géneros: regenerar, editar, exportar | un loop de muestra | ✅ |
+
+## ¿Puedo usar la música?
+
+Sí, en tus vídeos, juegos y grabaciones, también en los de pago. No pedimos regalías. Solo pedimos que digas que está hecha en Mubbset y, si puedes, que añadas un enlace a [mubbset.silzalab.com](https://mubbset.silzalab.com).
 
 ## Capturas
 

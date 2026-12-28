@@ -13,9 +13,9 @@
 [![версия](https://img.shields.io/github/v/release/popcorn2d/mubbset-releases?style=for-the-badge&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=f0602a)](https://github.com/popcorn2d/mubbset-releases/releases/latest)
 [![скачиваний](https://img.shields.io/github/downloads/popcorn2d/mubbset-releases/total?style=for-the-badge&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9&color=1d0d06)](https://github.com/popcorn2d/mubbset-releases/releases)
 
-### [⬇️ Скачать](#download)
+### [⬇️ Скачать](#download) · [▶️ Послушать в браузере](https://mubbset.silzalab.com/ru)
 
-<img src="docs/disc.gif" width="640" alt="На диске нарисован сам бит: полный оборот это два такта">
+<a href="https://mubbset.silzalab.com/ru"><img src="docs/disc.gif" width="640" alt="На диске нарисован сам бит: полный оборот это два такта"></a>
 
 </div>
 
@@ -58,6 +58,10 @@
 |---|:---:|:---:|
 | Хаус, техно, лоу-фай, эмбиент и трэп: всё целиком | ✅ | ✅ |
 | Остальные 15 жанров: пересборка, правка, экспорт | один луп на пробу | ✅ |
+
+## Можно ли брать музыку себе?
+
+Да, в свои видео, игры и записи, и платные тоже. Отчислений мы не просим. Просим только написать, что она сделана в Mubbset, и по возможности дать ссылку [mubbset.silzalab.com](https://mubbset.silzalab.com).
 
 ## Скриншоты
 

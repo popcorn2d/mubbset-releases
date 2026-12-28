@@ -13,9 +13,9 @@
 [![Version](https://img.shields.io/github/v/release/popcorn2d/mubbset-releases?style=for-the-badge&label=Version&color=f0602a)](https://github.com/popcorn2d/mubbset-releases/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/popcorn2d/mubbset-releases/total?style=for-the-badge&label=Downloads&color=1d0d06)](https://github.com/popcorn2d/mubbset-releases/releases)
 
-### [⬇️ Herunterladen](#download)
+### [⬇️ Herunterladen](#download) · [▶️ Im Browser anhören](https://mubbset.silzalab.com/de)
 
-<img src="docs/disc.gif" width="640" alt="Die Scheibe ist der Beat selbst: eine Umdrehung sind zwei Takte">
+<a href="https://mubbset.silzalab.com/de"><img src="docs/disc.gif" width="640" alt="Die Scheibe ist der Beat selbst: eine Umdrehung sind zwei Takte"></a>
 
 </div>
 
@@ -58,6 +58,10 @@ Der Download ist kostenlos. Fünf Genres funktionieren ohne Bezahlung vollständ
 |---|:---:|:---:|
 | House, Techno, Lo-Fi, Ambient und Trap: alles inklusive | ✅ | ✅ |
 | Die anderen 15 Genres: neu bauen, bearbeiten, exportieren | ein Loop zum Anhören | ✅ |
+
+## Darf ich die Musik verwenden?
+
+Ja, in deinen Videos, Spielen und Aufnahmen, auch in bezahlten. Lizenzgebühren verlangen wir nicht. Wir bitten nur darum, Mubbset zu nennen und wenn möglich einen Link auf [mubbset.silzalab.com](https://mubbset.silzalab.com) zu setzen.
 
 ## Screenshots
 
