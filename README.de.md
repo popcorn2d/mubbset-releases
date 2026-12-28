@@ -34,9 +34,11 @@ Drück auf die Scheibe, und **Mubbset** beginnt zu komponieren. Es schreibt Drum
 | 🎤 **Summ es vor** | Halte das Mikrofon und summe eine Melodie oder mach Beatbox: bum, ka, ts. Daraus wird ein Beat in deinem Genre, und genauso verbesserst du ihn über der Musik. Ein Versuch |
 | 💿 **Die Scheibe ist der Beat** | Du siehst jeden Schlag, bevor er klingt. Zieh die Scheibe seitlich für den Filter, Abheben startet den Aufbau |
 | 🌙 **DJ-Set** | Wechselt von Genre zu Genre oder bleibt bei einem, so lange du willst. Einen Sleep-Timer gibt es auch |
-| 🏃 **Musik für jede Aktivität** | Wähle Arbeit, Entspannen, Sport, Party, Unterwegs oder Schlaf, und die Musik läuft von selbst weiter. Beim Sport wird sie nach und nach kräftiger, beim Schlaf leiser, und nach einer Stunde hört sie auf |
+| 🏃 **Musik für jede Aktivität** | Wähle Arbeit, Entspannen, Sport, Party, Unterwegs oder Schlaf, und die Musik läuft von selbst weiter. Beim Sport wird sie nach und nach kräftiger, beim Schlaf leiser, und nach einer Stunde hört sie auf. Für die Arbeit gibt es Pausen: alle 25 Minuten wird die Musik 5 Minuten lang ruhig |
 | 🌧️ **Geräusche dazu** | Regen, Meer, Lagerfeuer, Wald oder Nacht zu jedem Beat, mit eigener Lautstärke |
 | ⏭️ **Deine Beats nacheinander** | Gespeicherte Beats und Lieblingsbeats laufen ohne Pause durch, wie ein einziger Mix |
+| 🎬 **Video zum Beat** | Ein Clip für Stories, TikTok und Shorts: Die Scheibe dreht sich, und der Beat zeichnet den Hintergrund. 15, 30 oder 60 Sekunden, hochkant, quadratisch oder breit |
+| 🧪 **Zwei Beats mischen** | Schlagzeug und Bass bleiben vom laufenden Beat, Melodie und Akkorde kommen von einem gespeicherten |
 | ⏯️ **Läuft im Hintergrund** | Schließ das Fenster, und die Musik läuft im Infobereich weiter. Medientasten an Tastatur und Kopfhörer starten, pausieren und springen weiter |
 | 🔗 **Beat teilen** | Schick einen kurzen Code in einem beliebigen Chat. Wer ihn einfügt, hört denselben Beat mit deinen Änderungen |
 | ✏️ **Alles bearbeiten** | Noten, Akkorde, Tonart, Swing, Klänge und Effekte jeder Spur. Sperr, was dir gefällt, und lass den Rest neu spielen |
