@@ -32,6 +32,7 @@ Pulsa el disco y **Mubbset** empieza a componer. Escribe batería, bajo, acordes
 | 🎛️ **20 géneros** | House, techno, drum & bass, garage, trance, phonk, trap, amapiano, dubstep, synthwave, lo-fi, ambient y más |
 | 💬 **Descríbelo con palabras** | Un ambiente, una actividad, un tempo o «sin melodía». Después, con más palabras, ajustas lo que suena |
 | 🎤 **Tararéalo** | Mantén pulsado el micrófono y tararea una melodía o haz beatbox: bum, ca, ts. Se convierte en un ritmo de tu género, y puedes corregirlo igual, encima de la música. Función de prueba |
+| 🎧 **Como una canción** | Pon cerca cualquier canción o elige un archivo. Mubbset oye el tempo, el ritmo y el ambiente y compone su propio ritmo con el mismo espíritu. No copia ni la melodía ni los sonidos |
 | 🥁 **Toca encima** | Cinco percusiones u ocho notas bajo tus dedos, encima de la música, y todas encajan con el ritmo. Pulsa «Grabar», y lo que toques se queda en él, a compás |
 | 💿 **El disco es el ritmo** | Ves cada golpe antes de oírlo. Arrastra el disco de lado para filtrar, pulsa Despegue para la subida |
 | 🌙 **DJ set** | Pasa de un género a otro, o se queda en uno, todo el tiempo que quieras. También hay temporizador |
@@ -46,7 +47,7 @@ Pulsa el disco y **Mubbset** empieza a componer. Escribe batería, bajo, acordes
 | 🔗 **Comparte un ritmo** | Envía un enlace por cualquier chat. Tu amigo lo abre en Mubbset y oye el mismo ritmo con tus cambios |
 | ✏️ **Edita todo** | Notas, acordes, tonalidad, swing, sonidos y efectos de cada capa. Bloquea lo que te guste y regenera el resto |
 | 🎙️ **Rap sobre el ritmo** | En trap, drill y phonk una voz rapea frases propias en el punto más alto y en la parte principal. Puedes cambiar la frase, bajarla o apagarla |
-| 📦 **Llévatelo** | Loop WAV sin cortes, pista completa, capas separadas, MIDI para Ableton, FL Studio, Logic y GarageBand |
+| 📦 **Llévatelo** | Pista completa, loop sin cortes o DJ set de hasta 30 minutos, en MP3 con su propia portada o en WAV, capas separadas, MIDI para Ableton, FL Studio, Logic y GarageBand |
 | 🎯 **Aprende tu gusto** | Di cuál de dos ritmos te gusta más y los siguientes se le parecerán. O arrastra el disco: más duro, más tranquilo, más oscuro o más claro mientras suena |
 | 🎨 **El ritmo dibuja el fondo** | Seis dibujos hechos con las notas de tu ritmo, que se mueven con su sonido, o uno propio que montas en Ajustes |
 | 🎻 **Instrumentos en vivo** | Descarga opcional de unos 2 GB: la red neuronal Magenta RealTime 2 toca las notas de tu ritmo con sonido en vivo. Se activa y se apaga mientras suena la música. Antes, la app comprueba si tu ordenador puede con ella |
@@ -91,7 +92,7 @@ Haz clic en tu sistema. El enlace siempre lleva a la última versión. Las versi
 
 ## Privacidad
 
-El micrófono se enciende solo mientras tarareas un ritmo, y esa grabación no sale de tu ordenador. Sin cuenta, tus ritmos se quedan en tu ordenador y la app solo se conecta para buscar actualizaciones aquí, en GitHub, para descargar la capa neuronal si la pides y para comprobar tu suscripción Plus. Para ello usa el correo que escribas o tu sesión de Boosty, que el servidor usa una vez y no guarda, y un número anónimo del ordenador para contar hasta dos. La cuenta de Mubbset es opcional. Si entras, guardamos tu correo y tus estadísticas de escucha (cuánto, qué géneros y modos, hora del día, botones pulsados, sistema, idioma y versión) en una base de datos en la UE. Las veis tú y el autor, y puedes desactivarlas o borrarlas en la app. La cuenta guarda también una copia de tus ajustes, ritmos guardados, me gusta y gustos, para que vuelvan en otro ordenador. La app solo te la muestra a ti y puedes desactivarla. Al eliminar la cuenta se borra todo.
+El micrófono se enciende solo mientras tarareas un ritmo o le dejas escuchar una canción, y esa grabación no sale de tu ordenador. Sin cuenta, tus ritmos se quedan en tu ordenador y la app solo se conecta para buscar actualizaciones aquí, en GitHub, para descargar la capa neuronal si la pides y para comprobar tu suscripción Plus. Para ello usa el correo que escribas o tu sesión de Boosty, que el servidor usa una vez y no guarda, y un número anónimo del ordenador para contar hasta dos. La cuenta de Mubbset es opcional. Si entras, guardamos tu correo y tus estadísticas de escucha (cuánto, qué géneros y modos, hora del día, botones pulsados, sistema, idioma y versión) en una base de datos en la UE. Las veis tú y el autor, y puedes desactivarlas o borrarlas en la app. La cuenta guarda también una copia de tus ajustes, ritmos guardados, me gusta y gustos, para que vuelvan en otro ordenador. La app solo te la muestra a ti y puedes desactivarla. Al eliminar la cuenta se borra todo. Todo sonido o vídeo que guardas lleva un número que no se oye. Si has entrado en tu cuenta, es el número de la cuenta, y el autor puede saber por él de quién es el archivo. Si no, es un número aleatorio que se queda en tu ordenador: muestra que los archivos los hizo la misma persona, pero no quién.
 
 ## Apoya el proyecto
 

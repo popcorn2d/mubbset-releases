@@ -32,6 +32,7 @@ Press the disc and **Mubbset** starts composing. It writes drums, bass, chords a
 | 🎛️ **20 genres** | House, techno, drum & bass, garage, trance, phonk, trap, amapiano, dubstep, synthwave, lo-fi, ambient and more |
 | 💬 **Describe it in words** | “Rain, calm” or “hard techno 140, no melody”. Then “darker”, “faster”, “more space” to adjust what is playing |
 | 🎤 **Hum it** | Hold the microphone and hum a tune or beatbox: boom, ka, ts. It becomes a beat in your genre. Then fix it the same way, over the music. An experiment |
+| 🎧 **Like a song** | Play any song nearby or pick a file. Mubbset hears its tempo, rhythm and mood and writes a beat of its own in the same spirit. It copies neither the melody nor the sounds |
 | 🥁 **Play along** | Five drums or eight notes under your fingers, right over the music, and every note fits the beat. Press Record, and your part stays in the beat, in rhythm |
 | 💿 **The disc is the beat** | You see every hit before it sounds. Drag the disc sideways for a filter sweep, press Lift-off for a build-up |
 | 🌙 **DJ set** | Moves from genre to genre, or stays in one, for as long as you like. There is a sleep timer too |
@@ -46,7 +47,7 @@ Press the disc and **Mubbset** starts composing. It writes drums, bass, chords a
 | 🔗 **Share a beat** | Send a link in any chat. A friend opens it in Mubbset and hears the same beat with your edits |
 | ✏️ **Edit everything** | Notes, chords, key, swing, sounds and effects of every layer. Lock the parts you like and regenerate the rest |
 | 🎙️ **Rap over the beat** | In trap, drill and phonk a voice reads our own lines at the peak and in the main part. Pick another line, turn it down or switch it off |
-| 📦 **Take it with you** | Seamless WAV loop, a full track, separate layers, MIDI for Ableton, FL Studio, Logic and GarageBand |
+| 📦 **Take it with you** | A full track, a seamless loop or a DJ set up to 30 minutes long, in MP3 with its own cover or in WAV, separate layers, MIDI for Ableton, FL Studio, Logic and GarageBand |
 | 🎯 **Learns your taste** | Say which of two beats you like more, and the next ones lean your way. Or drag the disc: harder, calmer, darker or brighter while the music plays |
 | 🎨 **The beat draws the background** | Six pictures made of the notes of the beat, moving with its sound, or your own one that you put together in Settings |
 | 🎻 **Live instruments** | An optional download of about 2 GB: a neural network, Magenta RealTime 2, plays the notes of your beat with a live sound. Switch it on and off as the music plays. The app checks first whether your computer can run it |
@@ -91,7 +92,7 @@ Click your system. The link always leads to the latest version. Older versions a
 
 ## Privacy
 
-The microphone turns on only while you hum a beat, and that recording never leaves your computer. Without an account your beats stay on your computer, and the app goes online only to look for updates here on GitHub, to download the neural layer if you ask for it, and to check your Plus membership. That check uses the email you enter or your Boosty sign-in, which the server uses once and does not store, plus an anonymous computer number to count two computers. A Mubbset account is optional. If you sign in, we store your email and your listening statistics (how long, which genres and modes, time of day, buttons pressed, system, language and version) in a database in the EU. You and the author can see them, and you can turn them off or erase them in the app. The account also keeps a copy of your settings, saved beats, likes and tastes, so that they come back on another computer. The app shows it only to you and it can be switched off. Deleting the account erases all of this.
+The microphone turns on only while you hum a beat or let it hear a song, and that recording never leaves your computer. Without an account your beats stay on your computer, and the app goes online only to look for updates here on GitHub, to download the neural layer if you ask for it, and to check your Plus membership. That check uses the email you enter or your Boosty sign-in, which the server uses once and does not store, plus an anonymous computer number to count two computers. A Mubbset account is optional. If you sign in, we store your email and your listening statistics (how long, which genres and modes, time of day, buttons pressed, system, language and version) in a database in the EU. You and the author can see them, and you can turn them off or erase them in the app. The account also keeps a copy of your settings, saved beats, likes and tastes, so that they come back on another computer. The app shows it only to you and it can be switched off. Deleting the account erases all of this. Every sound or video file you save carries an inaudible number. If you are signed in, it is your account number, and the author can see from it whose file it is. If not, it is a random number that stays on your computer: it shows that files were made by the same person, not by whom.
 
 ## Support the project
 

@@ -32,6 +32,7 @@ Aperte o disco e o **Mubbset** começa a compor. Ele escreve bateria, baixo, aco
 | 🎛️ **20 gêneros** | House, techno, drum & bass, garage, trance, phonk, trap, amapiano, dubstep, synthwave, lo-fi, ambient e mais |
 | 💬 **Descreva com palavras** | Um clima, uma atividade, um andamento ou “sem melodia”. Depois, com mais palavras, você ajusta o que está tocando |
 | 🎤 **Cantarole** | Segure o microfone e cantarole uma melodia ou faça beatbox: bum, ca, ts. Vira uma batida do seu gênero, e dá para corrigir do mesmo jeito, por cima da música. Em teste |
+| 🎧 **Como uma música** | Toque qualquer música por perto ou escolha um arquivo. O Mubbset ouve o tempo, o ritmo e o clima e compõe uma batida própria no mesmo espírito. Ele não copia nem a melodia nem os sons |
 | 🥁 **Toque junto** | Cinco peças de bateria ou oito notas sob os seus dedos, por cima da música, e todas combinam com a batida. Aperte “Gravar”, e o que você tocar fica na batida, no ritmo |
 | 💿 **O disco é a batida** | Você vê cada batida antes de ouvir. Arraste o disco para o lado para filtrar, aperte Decolagem para a subida |
 | 🌙 **DJ set** | Passa de um gênero a outro, ou fica em um só, pelo tempo que você quiser. Também há um timer |
@@ -46,7 +47,7 @@ Aperte o disco e o **Mubbset** começa a compor. Ele escreve bateria, baixo, aco
 | 🔗 **Compartilhe a batida** | Envie um link em qualquer chat. Um amigo abre no Mubbset e ouve a mesma batida com as suas mudanças |
 | ✏️ **Edite tudo** | Notas, acordes, tom, swing, sons e efeitos de cada camada. Trave o que gostou e gere o resto de novo |
 | 🎙️ **Rap por cima da batida** | No trap, no drill e no phonk uma voz canta frases nossas no auge e na parte principal. Troque a frase, abaixe ou desligue |
-| 📦 **Leve com você** | Loop WAV sem emendas, faixa inteira, camadas separadas, MIDI para Ableton, FL Studio, Logic e GarageBand |
+| 📦 **Leve com você** | Faixa inteira, loop sem emendas ou DJ set de até 30 minutos, em MP3 com capa própria ou em WAV, camadas separadas, MIDI para Ableton, FL Studio, Logic e GarageBand |
 | 🎯 **Aprende o seu gosto** | Diga qual de duas batidas você prefere, e as próximas serão parecidas. Ou arraste o disco: mais pesado, mais calmo, mais escuro ou mais claro com a música tocando |
 | 🎨 **A batida desenha o fundo** | Seis desenhos feitos das notas da batida, que se movem com o som, ou um seu, montado nas configurações |
 | 🎻 **Instrumentos ao vivo** | Download opcional de cerca de 2 GB: a rede neural Magenta RealTime 2 toca as notas da sua batida com som ao vivo. Liga e desliga com a música tocando. Antes, o app verifica se o seu computador dá conta |
@@ -91,7 +92,7 @@ Clique no seu sistema. O link sempre leva à versão mais recente. Versões ante
 
 ## Privacidade
 
-O microfone só liga enquanto você cantarola uma batida, e essa gravação não sai do seu computador. Sem conta, suas batidas ficam no seu computador e o app só acessa a internet para procurar atualizações aqui no GitHub, para baixar a camada neural, se você pedir, e para verificar sua assinatura Plus. Para isso ele usa o e-mail informado ou seu login do Boosty, que o servidor usa uma vez e não guarda, e um número anônimo do computador para contar dois computadores. A conta do Mubbset é opcional. Se você entrar, guardamos seu e-mail e suas estatísticas de escuta (quanto tempo, quais gêneros e modos, hora do dia, botões apertados, sistema, idioma e versão) em um banco de dados na UE. Você e o autor podem vê-las, e dá para desligar ou apagar no app. A conta também guarda uma cópia dos seus ajustes, batidas salvas, curtidas e gostos, para que voltem em outro computador. O app só a mostra a você e dá para desligá-la. Excluir a conta apaga tudo.
+O microfone só liga enquanto você cantarola uma batida ou deixa uma música tocar para ele, e essa gravação não sai do seu computador. Sem conta, suas batidas ficam no seu computador e o app só acessa a internet para procurar atualizações aqui no GitHub, para baixar a camada neural, se você pedir, e para verificar sua assinatura Plus. Para isso ele usa o e-mail informado ou seu login do Boosty, que o servidor usa uma vez e não guarda, e um número anônimo do computador para contar dois computadores. A conta do Mubbset é opcional. Se você entrar, guardamos seu e-mail e suas estatísticas de escuta (quanto tempo, quais gêneros e modos, hora do dia, botões apertados, sistema, idioma e versão) em um banco de dados na UE. Você e o autor podem vê-las, e dá para desligar ou apagar no app. A conta também guarda uma cópia dos seus ajustes, batidas salvas, curtidas e gostos, para que voltem em outro computador. O app só a mostra a você e dá para desligá-la. Excluir a conta apaga tudo. Todo arquivo de som ou vídeo que você salva leva um número que não se ouve. Se você entrou na conta, é o número dela, e o autor consegue saber por ele de quem é o arquivo. Se não, é um número aleatório que fica no seu computador: mostra que os arquivos foram feitos pela mesma pessoa, mas não por quem.
 
 ## Apoie o projeto
 
