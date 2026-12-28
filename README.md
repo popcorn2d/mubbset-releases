@@ -32,6 +32,7 @@ Press the disc and **Mubbset** starts composing. It writes drums, bass, chords a
 | 🎛️ **20 genres** | House, techno, drum & bass, garage, trance, phonk, trap, amapiano, dubstep, synthwave, lo-fi, ambient and more |
 | 💬 **Describe it in words** | “Rain, calm” or “hard techno 140, no melody”. Then “darker”, “faster”, “more space” to adjust what is playing |
 | 🎤 **Hum it** | Hold the microphone and hum a tune or beatbox: boom, ka, ts. It becomes a beat in your genre. Then fix it the same way, over the music. An experiment |
+| 🥁 **Play along** | Five drums or eight notes under your fingers, right over the music, and every note fits the beat. Press Record, and your part stays in the beat, in rhythm |
 | 💿 **The disc is the beat** | You see every hit before it sounds. Drag the disc sideways for a filter sweep, press Lift-off for a build-up |
 | 🌙 **DJ set** | Moves from genre to genre, or stays in one, for as long as you like. There is a sleep timer too |
 | 🏃 **Music for what you do** | Pick work, rest, sport, a party, the road or sleep, and the music keeps going by itself. Sport builds up step by step, sleep gets quieter and stops after an hour. Work can have breaks: every 25 minutes the music turns calm for 5 |
@@ -40,7 +41,7 @@ Press the disc and **Mubbset** starts composing. It writes drums, bass, chords a
 | 🎬 **Video of the beat** | A clip for Stories, TikTok and Shorts with the spinning disc and the picture drawn by the beat: 15, 30 or 60 seconds, vertical, square or wide |
 | 🧪 **Mix two beats** | Keep the drums and bass of the beat that is playing and take the melody and chords from a saved one |
 | ⏯️ **Plays in the background** | Close the window and it keeps going from the tray. Media keys on your keyboard and headphones play, pause and skip |
-| 🔗 **Share a beat** | Send a short code in any chat. A friend pastes it and hears the same beat with your edits |
+| 🔗 **Share a beat** | Send a short code in any chat. A friend pastes it and hears the same beat with your edits. A link with this code opens the beat in the app right away |
 | ✏️ **Edit everything** | Notes, chords, key, swing, sounds and effects of every layer. Lock the parts you like and regenerate the rest |
 | 🎙️ **Rap over the beat** | In trap, drill and phonk a voice reads our own lines at the peak and in the main part. Pick another line, turn it down or switch it off |
 | 📦 **Take it with you** | Seamless WAV loop, a full track, separate layers, MIDI for Ableton, FL Studio, Logic and GarageBand |

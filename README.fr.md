@@ -32,6 +32,7 @@ Appuyez sur le disque et **Mubbset** se met à composer. Il écrit la batterie, 
 | 🎛️ **20 genres** | House, techno, drum & bass, garage, trance, phonk, trap, amapiano, dubstep, synthwave, lo-fi, ambient et d’autres |
 | 💬 **Décrivez avec des mots** | Une ambiance, une activité, un tempo ou « sans mélodie ». D’autres mots ajustent ensuite ce qui joue |
 | 🎤 **Fredonnez-le** | Maintenez le micro et fredonnez une mélodie ou faites du beatbox : boum, ka, ts. Cela devient un beat de votre genre, que vous corrigez de la même façon, sur la musique. À l’essai |
+| 🥁 **Jouez par-dessus** | Cinq percussions ou huit notes sous vos doigts, sur la musique, et toutes vont avec le beat. Appuyez sur « Enregistrer », et votre partie reste dans le beat, en rythme |
 | 💿 **Le disque est le beat** | Vous voyez chaque coup avant de l’entendre. Tirez le disque sur le côté pour filtrer, Décollage lance la montée |
 | 🌙 **DJ set** | Passe d’un genre à l’autre, ou reste dans un seul, aussi longtemps que vous voulez. Il y a aussi une minuterie |
 | 🏃 **La musique de chaque moment** | Choisissez travail, détente, sport, fête, route ou sommeil, et la musique continue toute seule. Pour le sport elle monte peu à peu, pour le sommeil elle s’apaise et s’arrête au bout d’une heure. Le travail peut avoir des pauses : toutes les 25 minutes, la musique se calme pendant 5 |
@@ -40,7 +41,7 @@ Appuyez sur le disque et **Mubbset** se met à composer. Il écrit la batterie, 
 | 🎬 **Vidéo du beat** | Un clip pour les stories, TikTok et Shorts : le disque tourne et le beat dessine le fond. 15, 30 ou 60 secondes, vertical, carré ou large |
 | 🧪 **Mélanger deux beats** | La batterie et la basse restent celles du beat en cours, la mélodie et les accords viennent d’un beat enregistré |
 | ⏯️ **Joue en arrière-plan** | Fermez la fenêtre, la musique continue depuis la zone de notification. Les touches multimédia du clavier et du casque lancent, mettent en pause et passent au suivant |
-| 🔗 **Partager un beat** | Envoyez un code court dans n’importe quel chat. Un ami le colle et entend le même beat avec vos retouches |
+| 🔗 **Partager un beat** | Envoyez un code court dans n’importe quel chat. Un ami le colle et entend le même beat avec vos retouches. Un lien avec ce code ouvre le beat directement dans l’application |
 | ✏️ **Tout se modifie** | Notes, accords, tonalité, swing, sons et effets de chaque piste. Verrouillez ce qui vous plaît et régénérez le reste |
 | 🎙️ **Du rap sur le beat** | En trap, drill et phonk, une voix rappe nos propres phrases au sommet et dans la partie principale. Changez de phrase, baissez-la ou coupez-la |
 | 📦 **À emporter** | Boucle WAV sans coupure, morceau entier, pistes séparées, MIDI pour Ableton, FL Studio, Logic et GarageBand |

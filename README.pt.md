@@ -32,6 +32,7 @@ Aperte o disco e o **Mubbset** começa a compor. Ele escreve bateria, baixo, aco
 | 🎛️ **20 gêneros** | House, techno, drum & bass, garage, trance, phonk, trap, amapiano, dubstep, synthwave, lo-fi, ambient e mais |
 | 💬 **Descreva com palavras** | Um clima, uma atividade, um andamento ou “sem melodia”. Depois, com mais palavras, você ajusta o que está tocando |
 | 🎤 **Cantarole** | Segure o microfone e cantarole uma melodia ou faça beatbox: bum, ca, ts. Vira uma batida do seu gênero, e dá para corrigir do mesmo jeito, por cima da música. Em teste |
+| 🥁 **Toque junto** | Cinco peças de bateria ou oito notas sob os seus dedos, por cima da música, e todas combinam com a batida. Aperte “Gravar”, e o que você tocar fica na batida, no ritmo |
 | 💿 **O disco é a batida** | Você vê cada batida antes de ouvir. Arraste o disco para o lado para filtrar, aperte Decolagem para a subida |
 | 🌙 **DJ set** | Passa de um gênero a outro, ou fica em um só, pelo tempo que você quiser. Também há um timer |
 | 🏃 **Música para cada atividade** | Escolha trabalho, descanso, esporte, festa, estrada ou sono, e a música segue sozinha. No esporte ela ganha força aos poucos; no sono vai baixando e para depois de uma hora. O trabalho pode ter pausas: a cada 25 minutos a música se acalma por 5 |
@@ -40,7 +41,7 @@ Aperte o disco e o **Mubbset** começa a compor. Ele escreve bateria, baixo, aco
 | 🎬 **Vídeo da batida** | Um clipe para Stories, TikTok e Shorts: o disco gira e a própria batida desenha o fundo. 15, 30 ou 60 segundos, vertical, quadrado ou largo |
 | 🧪 **Misturar duas batidas** | A bateria e o baixo ficam da batida que está tocando, a melodia e os acordes vêm de uma salva |
 | ⏯️ **Toca em segundo plano** | Feche a janela e a música continua na bandeja. As teclas de mídia do teclado e do fone tocam, pausam e avançam |
-| 🔗 **Compartilhe a batida** | Envie um código curto em qualquer chat. Um amigo cola e ouve a mesma batida com as suas mudanças |
+| 🔗 **Compartilhe a batida** | Envie um código curto em qualquer chat. Um amigo cola e ouve a mesma batida com as suas mudanças. Um link com esse código abre a batida direto no aplicativo |
 | ✏️ **Edite tudo** | Notas, acordes, tom, swing, sons e efeitos de cada camada. Trave o que gostou e gere o resto de novo |
 | 🎙️ **Rap por cima da batida** | No trap, no drill e no phonk uma voz canta frases nossas no auge e na parte principal. Troque a frase, abaixe ou desligue |
 | 📦 **Leve com você** | Loop WAV sem emendas, faixa inteira, camadas separadas, MIDI para Ableton, FL Studio, Logic e GarageBand |

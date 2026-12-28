@@ -32,6 +32,7 @@ Drück auf die Scheibe, und **Mubbset** beginnt zu komponieren. Es schreibt Drum
 | 🎛️ **20 Genres** | House, Techno, Drum & Bass, Garage, Trance, Phonk, Trap, Amapiano, Dubstep, Synthwave, Lo-Fi, Ambient und mehr |
 | 💬 **Mit Worten beschreiben** | Eine Stimmung, eine Tätigkeit, ein Tempo oder „ohne Melodie“. Mit weiteren Worten passt du an, was gerade läuft |
 | 🎤 **Summ es vor** | Halte das Mikrofon und summe eine Melodie oder mach Beatbox: bum, ka, ts. Daraus wird ein Beat in deinem Genre, und genauso verbesserst du ihn über der Musik. Ein Versuch |
+| 🥁 **Spiel mit** | Fünf Drums oder acht Töne unter deinen Fingern, direkt zur Musik, und jeder Ton passt zum Beat. Drück auf „Aufnehmen“, und dein Part bleibt im Beat, genau im Takt |
 | 💿 **Die Scheibe ist der Beat** | Du siehst jeden Schlag, bevor er klingt. Zieh die Scheibe seitlich für den Filter, Abheben startet den Aufbau |
 | 🌙 **DJ-Set** | Wechselt von Genre zu Genre oder bleibt bei einem, so lange du willst. Einen Sleep-Timer gibt es auch |
 | 🏃 **Musik für jede Aktivität** | Wähle Arbeit, Entspannen, Sport, Party, Unterwegs oder Schlaf, und die Musik läuft von selbst weiter. Beim Sport wird sie nach und nach kräftiger, beim Schlaf leiser, und nach einer Stunde hört sie auf. Für die Arbeit gibt es Pausen: alle 25 Minuten wird die Musik 5 Minuten lang ruhig |
@@ -40,7 +41,7 @@ Drück auf die Scheibe, und **Mubbset** beginnt zu komponieren. Es schreibt Drum
 | 🎬 **Video zum Beat** | Ein Clip für Stories, TikTok und Shorts: Die Scheibe dreht sich, und der Beat zeichnet den Hintergrund. 15, 30 oder 60 Sekunden, hochkant, quadratisch oder breit |
 | 🧪 **Zwei Beats mischen** | Schlagzeug und Bass bleiben vom laufenden Beat, Melodie und Akkorde kommen von einem gespeicherten |
 | ⏯️ **Läuft im Hintergrund** | Schließ das Fenster, und die Musik läuft im Infobereich weiter. Medientasten an Tastatur und Kopfhörer starten, pausieren und springen weiter |
-| 🔗 **Beat teilen** | Schick einen kurzen Code in einem beliebigen Chat. Wer ihn einfügt, hört denselben Beat mit deinen Änderungen |
+| 🔗 **Beat teilen** | Schick einen kurzen Code in einem beliebigen Chat. Wer ihn einfügt, hört denselben Beat mit deinen Änderungen. Ein Link mit diesem Code öffnet den Beat direkt in der App |
 | ✏️ **Alles bearbeiten** | Noten, Akkorde, Tonart, Swing, Klänge und Effekte jeder Spur. Sperr, was dir gefällt, und lass den Rest neu spielen |
 | 🎙️ **Rap über dem Beat** | In Trap, Drill und Phonk rappt eine Stimme unsere eigenen Zeilen auf dem Höhepunkt und im Hauptteil. Zeile wechseln, leiser stellen oder ausschalten |
 | 📦 **Zum Mitnehmen** | Nahtloser WAV-Loop, ganzer Track, einzelne Spuren, MIDI für Ableton, FL Studio, Logic und GarageBand |

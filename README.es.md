@@ -32,6 +32,7 @@ Pulsa el disco y **Mubbset** empieza a componer. Escribe batería, bajo, acordes
 | 🎛️ **20 géneros** | House, techno, drum & bass, garage, trance, phonk, trap, amapiano, dubstep, synthwave, lo-fi, ambient y más |
 | 💬 **Descríbelo con palabras** | Un ambiente, una actividad, un tempo o «sin melodía». Después, con más palabras, ajustas lo que suena |
 | 🎤 **Tararéalo** | Mantén pulsado el micrófono y tararea una melodía o haz beatbox: bum, ca, ts. Se convierte en un ritmo de tu género, y puedes corregirlo igual, encima de la música. Función de prueba |
+| 🥁 **Toca encima** | Cinco percusiones u ocho notas bajo tus dedos, encima de la música, y todas encajan con el ritmo. Pulsa «Grabar», y lo que toques se queda en él, a compás |
 | 💿 **El disco es el ritmo** | Ves cada golpe antes de oírlo. Arrastra el disco de lado para filtrar, pulsa Despegue para la subida |
 | 🌙 **DJ set** | Pasa de un género a otro, o se queda en uno, todo el tiempo que quieras. También hay temporizador |
 | 🏃 **Música para cada actividad** | Elige trabajo, descanso, deporte, fiesta, viaje o sueño y la música seguirá sola. El deporte va ganando fuerza; el sueño se va apagando y se detiene en una hora. El trabajo puede tener pausas: cada 25 minutos la música se calma durante 5 |
@@ -40,7 +41,7 @@ Pulsa el disco y **Mubbset** empieza a componer. Escribe batería, bajo, acordes
 | 🎬 **Vídeo del ritmo** | Un clip para Stories, TikTok y Shorts: el disco gira y el propio ritmo dibuja el fondo. De 15, 30 o 60 segundos, vertical, cuadrado o ancho |
 | 🧪 **Mezcla dos ritmos** | La batería y el bajo se quedan del ritmo que suena; la melodía y los acordes vienen de uno guardado |
 | ⏯️ **Suena de fondo** | Cierra la ventana y sigue desde la bandeja. Las teclas multimedia del teclado y los auriculares reproducen, pausan y saltan |
-| 🔗 **Comparte un ritmo** | Envía un código corto por cualquier chat. Tu amigo lo pega y oye el mismo ritmo con tus cambios |
+| 🔗 **Comparte un ritmo** | Envía un código corto por cualquier chat. Tu amigo lo pega y oye el mismo ritmo con tus cambios. Un enlace con ese código abre el ritmo directamente en la aplicación |
 | ✏️ **Edita todo** | Notas, acordes, tonalidad, swing, sonidos y efectos de cada capa. Bloquea lo que te guste y regenera el resto |
 | 🎙️ **Rap sobre el ritmo** | En trap, drill y phonk una voz rapea frases propias en el punto más alto y en la parte principal. Puedes cambiar la frase, bajarla o apagarla |
 | 📦 **Llévatelo** | Loop WAV sin cortes, pista completa, capas separadas, MIDI para Ableton, FL Studio, Logic y GarageBand |
