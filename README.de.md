@@ -39,15 +39,18 @@ Drück auf die Scheibe, und **Mubbset** beginnt zu komponieren. Es schreibt Drum
 | 🌧️ **Geräusche dazu** | Regen, Meer, Lagerfeuer, Wald oder Nacht zu jedem Beat, mit eigener Lautstärke |
 | ⏭️ **Deine Beats nacheinander** | Gespeicherte Beats und Lieblingsbeats laufen ohne Pause durch, wie ein einziger Mix |
 | 🎬 **Video zum Beat** | Ein Clip für Stories, TikTok und Shorts: Die Scheibe dreht sich, und der Beat zeichnet den Hintergrund. 15, 30 oder 60 Sekunden, hochkant, quadratisch oder breit |
+| 🎼 **Musik für dein Video** | Genau so lang wie dein Video, von 10 Sekunden bis 10 Minuten, mit einem richtigen Schluss statt eines Abbruchs. Gib die Länge ein oder wähl das Video: Es bleibt auf deinem Computer |
+| 🖼️ **Coverbild** | Ein Bild mit 4000 mal 4000 Pixeln und der Scheibe deines Beats, für Musikdienste und Posts, mit unserem Logo oder ohne |
 | 🧪 **Zwei Beats mischen** | Schlagzeug und Bass bleiben vom laufenden Beat, Melodie und Akkorde kommen von einem gespeicherten |
 | ⏯️ **Läuft im Hintergrund** | Schließ das Fenster, und die Musik läuft im Infobereich weiter. Medientasten an Tastatur und Kopfhörer starten, pausieren und springen weiter |
-| 🔗 **Beat teilen** | Schick einen kurzen Code in einem beliebigen Chat. Wer ihn einfügt, hört denselben Beat mit deinen Änderungen. Ein Link mit diesem Code öffnet den Beat direkt in der App |
+| 🔗 **Beat teilen** | Schick einen Link in einem beliebigen Chat. Wer ihn in Mubbset öffnet, hört denselben Beat mit deinen Änderungen |
 | ✏️ **Alles bearbeiten** | Noten, Akkorde, Tonart, Swing, Klänge und Effekte jeder Spur. Sperr, was dir gefällt, und lass den Rest neu spielen |
 | 🎙️ **Rap über dem Beat** | In Trap, Drill und Phonk rappt eine Stimme unsere eigenen Zeilen auf dem Höhepunkt und im Hauptteil. Zeile wechseln, leiser stellen oder ausschalten |
 | 📦 **Zum Mitnehmen** | Nahtloser WAV-Loop, ganzer Track, einzelne Spuren, MIDI für Ableton, FL Studio, Logic und GarageBand |
 | 🎯 **Lernt deinen Geschmack** | Sag, welcher von zwei Beats dir besser gefällt, und die nächsten passen dazu. Oder zieh die Scheibe: härter, ruhiger, dunkler oder heller, während die Musik läuft |
 | 🎨 **Der Beat zeichnet den Hintergrund** | Sechs Bilder aus den Noten des Beats, die sich mit seinem Klang bewegen, oder ein eigenes, das du in den Einstellungen zusammenstellst |
 | 🎻 **Live-Instrumente** | Optionaler Download von etwa 2 GB: Das neuronale Netz Magenta RealTime 2 spielt die Noten deines Beats mit Live-Klang. Lässt sich während der Musik ein- und ausschalten. Vorher prüft die App, ob dein Computer das schafft |
+| 🌍 **18 Sprachen** | Deutsch, Englisch, Russisch, Spanisch, Französisch, Portugiesisch, Italienisch, Polnisch, Türkisch, Ukrainisch, Niederländisch, Indonesisch, Vietnamesisch, Japanisch, Koreanisch, Chinesisch (vereinfacht und traditionell) und Hindi. In jeder davon kannst du die Musik beschreiben |
 | 🔄 **Hält sich aktuell** | Neue Versionen kommen von dieser Seite und werden per Klick installiert oder von selbst, wenn du das Programm beendest |
 
 ## Kostenlos und Plus

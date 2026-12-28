@@ -39,15 +39,18 @@ Aperte o disco e o **Mubbset** começa a compor. Ele escreve bateria, baixo, aco
 | 🌧️ **Sons ao redor** | Chuva, mar, fogueira, floresta ou noite com qualquer batida, com volume próprio |
 | ⏭️ **Suas batidas em sequência** | As batidas salvas e as curtidas tocam uma após a outra, sem pausas, como um só mix |
 | 🎬 **Vídeo da batida** | Um clipe para Stories, TikTok e Shorts: o disco gira e a própria batida desenha o fundo. 15, 30 ou 60 segundos, vertical, quadrado ou largo |
+| 🎼 **Música para o seu vídeo** | Exatamente a duração do seu vídeo, de 10 segundos a 10 minutos, com um final de verdade em vez de um corte. Digite a duração ou escolha o vídeo: ele fica no seu computador |
+| 🖼️ **Capa** | Uma imagem de 4000 por 4000 com o disco da sua batida, para serviços de música e posts, com o nosso logo ou sem ele |
 | 🧪 **Misturar duas batidas** | A bateria e o baixo ficam da batida que está tocando, a melodia e os acordes vêm de uma salva |
 | ⏯️ **Toca em segundo plano** | Feche a janela e a música continua na bandeja. As teclas de mídia do teclado e do fone tocam, pausam e avançam |
-| 🔗 **Compartilhe a batida** | Envie um código curto em qualquer chat. Um amigo cola e ouve a mesma batida com as suas mudanças. Um link com esse código abre a batida direto no aplicativo |
+| 🔗 **Compartilhe a batida** | Envie um link em qualquer chat. Um amigo abre no Mubbset e ouve a mesma batida com as suas mudanças |
 | ✏️ **Edite tudo** | Notas, acordes, tom, swing, sons e efeitos de cada camada. Trave o que gostou e gere o resto de novo |
 | 🎙️ **Rap por cima da batida** | No trap, no drill e no phonk uma voz canta frases nossas no auge e na parte principal. Troque a frase, abaixe ou desligue |
 | 📦 **Leve com você** | Loop WAV sem emendas, faixa inteira, camadas separadas, MIDI para Ableton, FL Studio, Logic e GarageBand |
 | 🎯 **Aprende o seu gosto** | Diga qual de duas batidas você prefere, e as próximas serão parecidas. Ou arraste o disco: mais pesado, mais calmo, mais escuro ou mais claro com a música tocando |
 | 🎨 **A batida desenha o fundo** | Seis desenhos feitos das notas da batida, que se movem com o som, ou um seu, montado nas configurações |
 | 🎻 **Instrumentos ao vivo** | Download opcional de cerca de 2 GB: a rede neural Magenta RealTime 2 toca as notas da sua batida com som ao vivo. Liga e desliga com a música tocando. Antes, o app verifica se o seu computador dá conta |
+| 🌍 **18 idiomas** | Português, inglês, russo, espanhol, alemão, francês, italiano, polonês, turco, ucraniano, holandês, indonésio, vietnamita, japonês, coreano, chinês (simplificado e tradicional) e hindi. Dá para descrever a música em qualquer um deles |
 | 🔄 **Atualiza sozinho** | As novas versões vêm desta página e são instaladas com um clique ou sozinhas, quando você sai do programa |
 
 ## Grátis e Plus

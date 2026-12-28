@@ -39,15 +39,18 @@ Press the disc and **Mubbset** starts composing. It writes drums, bass, chords a
 | 🌧️ **Sounds around you** | Rain, sea, campfire, forest or night on top of any beat, with a volume of their own |
 | ⏭️ **Play your beats in a row** | Saved and liked beats go one after another without gaps, as one mix |
 | 🎬 **Video of the beat** | A clip for Stories, TikTok and Shorts with the spinning disc and the picture drawn by the beat: 15, 30 or 60 seconds, vertical, square or wide |
+| 🎼 **Music for your video** | A track exactly as long as your video, from 10 seconds to 10 minutes, with a real ending instead of a cut. Type the length or pick the video: it stays on your computer |
+| 🖼️ **Cover picture** | A 4000 by 4000 picture with the disc of your beat for music services and posts, with our logo or without it |
 | 🧪 **Mix two beats** | Keep the drums and bass of the beat that is playing and take the melody and chords from a saved one |
 | ⏯️ **Plays in the background** | Close the window and it keeps going from the tray. Media keys on your keyboard and headphones play, pause and skip |
-| 🔗 **Share a beat** | Send a short code in any chat. A friend pastes it and hears the same beat with your edits. A link with this code opens the beat in the app right away |
+| 🔗 **Share a beat** | Send a link in any chat. A friend opens it in Mubbset and hears the same beat with your edits |
 | ✏️ **Edit everything** | Notes, chords, key, swing, sounds and effects of every layer. Lock the parts you like and regenerate the rest |
 | 🎙️ **Rap over the beat** | In trap, drill and phonk a voice reads our own lines at the peak and in the main part. Pick another line, turn it down or switch it off |
 | 📦 **Take it with you** | Seamless WAV loop, a full track, separate layers, MIDI for Ableton, FL Studio, Logic and GarageBand |
 | 🎯 **Learns your taste** | Say which of two beats you like more, and the next ones lean your way. Or drag the disc: harder, calmer, darker or brighter while the music plays |
 | 🎨 **The beat draws the background** | Six pictures made of the notes of the beat, moving with its sound, or your own one that you put together in Settings |
 | 🎻 **Live instruments** | An optional download of about 2 GB: a neural network, Magenta RealTime 2, plays the notes of your beat with a live sound. Switch it on and off as the music plays. The app checks first whether your computer can run it |
+| 🌍 **18 languages** | English, Russian, Spanish, German, French, Portuguese, Italian, Polish, Turkish, Ukrainian, Dutch, Indonesian, Vietnamese, Japanese, Korean, Chinese (Simplified and Traditional) and Hindi. Describe the music in any of them |
 | 🔄 **Updates itself** | New versions come from this page and install with one click, or on their own when you quit |
 
 ## Free and Plus

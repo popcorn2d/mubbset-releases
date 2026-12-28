@@ -39,15 +39,18 @@ Appuyez sur le disque et **Mubbset** se met à composer. Il écrit la batterie, 
 | 🌧️ **Sons d’ambiance** | Pluie, mer, feu de camp, forêt ou nuit avec tous les beats, avec leur propre volume |
 | ⏭️ **Vos beats enchaînés** | Les beats enregistrés et ceux que vous aimez se suivent sans pause, comme un seul mix |
 | 🎬 **Vidéo du beat** | Un clip pour les stories, TikTok et Shorts : le disque tourne et le beat dessine le fond. 15, 30 ou 60 secondes, vertical, carré ou large |
+| 🎼 **De la musique pour votre vidéo** | Exactement la durée de votre vidéo, de 10 secondes à 10 minutes, avec une vraie fin au lieu d’une coupure. Indiquez la durée ou choisissez la vidéo : elle reste sur votre ordinateur |
+| 🖼️ **Pochette** | Une image de 4000 sur 4000 avec le disque de votre beat, pour les services de musique et vos publications, avec notre logo ou sans |
 | 🧪 **Mélanger deux beats** | La batterie et la basse restent celles du beat en cours, la mélodie et les accords viennent d’un beat enregistré |
 | ⏯️ **Joue en arrière-plan** | Fermez la fenêtre, la musique continue depuis la zone de notification. Les touches multimédia du clavier et du casque lancent, mettent en pause et passent au suivant |
-| 🔗 **Partager un beat** | Envoyez un code court dans n’importe quel chat. Un ami le colle et entend le même beat avec vos retouches. Un lien avec ce code ouvre le beat directement dans l’application |
+| 🔗 **Partager un beat** | Envoyez un lien dans n’importe quel chat. Un ami l’ouvre dans Mubbset et entend le même beat avec vos retouches |
 | ✏️ **Tout se modifie** | Notes, accords, tonalité, swing, sons et effets de chaque piste. Verrouillez ce qui vous plaît et régénérez le reste |
 | 🎙️ **Du rap sur le beat** | En trap, drill et phonk, une voix rappe nos propres phrases au sommet et dans la partie principale. Changez de phrase, baissez-la ou coupez-la |
 | 📦 **À emporter** | Boucle WAV sans coupure, morceau entier, pistes séparées, MIDI pour Ableton, FL Studio, Logic et GarageBand |
 | 🎯 **Apprend vos goûts** | Dites lequel de deux beats vous plaît le plus, et les suivants lui ressembleront. Ou tirez le disque : plus dur, plus calme, plus sombre ou plus clair pendant la musique |
 | 🎨 **Le beat dessine le fond** | Six dessins faits des notes du beat, qui bougent avec le son, ou le vôtre, à composer dans les réglages |
 | 🎻 **Instruments live** | Téléchargement facultatif d’environ 2 Go : le réseau de neurones Magenta RealTime 2 joue les notes de votre beat avec un son live. S’active et se coupe pendant la musique. L’app vérifie d’abord si votre ordinateur en est capable |
+| 🌍 **18 langues** | Français, anglais, russe, espagnol, allemand, portugais, italien, polonais, turc, ukrainien, néerlandais, indonésien, vietnamien, japonais, coréen, chinois (simplifié et traditionnel) et hindi. Vous pouvez décrire la musique dans chacune d’elles |
 | 🔄 **Se met à jour** | Les nouvelles versions viennent de cette page et s’installent en un clic, ou toutes seules quand vous quittez le programme |
 
 ## Gratuit et Plus

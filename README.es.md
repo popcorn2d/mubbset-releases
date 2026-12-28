@@ -39,15 +39,18 @@ Pulsa el disco y **Mubbset** empieza a componer. Escribe batería, bajo, acordes
 | 🌧️ **Sonidos de fondo** | Lluvia, mar, hoguera, bosque o noche con cualquier ritmo y con su propio volumen |
 | ⏭️ **Tus ritmos seguidos** | Los ritmos guardados y los que te gustan suenan uno tras otro sin pausas, como una sola mezcla |
 | 🎬 **Vídeo del ritmo** | Un clip para Stories, TikTok y Shorts: el disco gira y el propio ritmo dibuja el fondo. De 15, 30 o 60 segundos, vertical, cuadrado o ancho |
+| 🎼 **Música para tu vídeo** | Dura exactamente lo mismo que tu vídeo, de 10 segundos a 10 minutos, y tiene un final de verdad en lugar de un corte. Escribe la duración o elige el vídeo: se queda en tu ordenador |
+| 🖼️ **Portada** | Una imagen de 4000 por 4000 con el disco de tu ritmo para servicios de música y publicaciones, con nuestro logo o sin él |
 | 🧪 **Mezcla dos ritmos** | La batería y el bajo se quedan del ritmo que suena; la melodía y los acordes vienen de uno guardado |
 | ⏯️ **Suena de fondo** | Cierra la ventana y sigue desde la bandeja. Las teclas multimedia del teclado y los auriculares reproducen, pausan y saltan |
-| 🔗 **Comparte un ritmo** | Envía un código corto por cualquier chat. Tu amigo lo pega y oye el mismo ritmo con tus cambios. Un enlace con ese código abre el ritmo directamente en la aplicación |
+| 🔗 **Comparte un ritmo** | Envía un enlace por cualquier chat. Tu amigo lo abre en Mubbset y oye el mismo ritmo con tus cambios |
 | ✏️ **Edita todo** | Notas, acordes, tonalidad, swing, sonidos y efectos de cada capa. Bloquea lo que te guste y regenera el resto |
 | 🎙️ **Rap sobre el ritmo** | En trap, drill y phonk una voz rapea frases propias en el punto más alto y en la parte principal. Puedes cambiar la frase, bajarla o apagarla |
 | 📦 **Llévatelo** | Loop WAV sin cortes, pista completa, capas separadas, MIDI para Ableton, FL Studio, Logic y GarageBand |
 | 🎯 **Aprende tu gusto** | Di cuál de dos ritmos te gusta más y los siguientes se le parecerán. O arrastra el disco: más duro, más tranquilo, más oscuro o más claro mientras suena |
 | 🎨 **El ritmo dibuja el fondo** | Seis dibujos hechos con las notas de tu ritmo, que se mueven con su sonido, o uno propio que montas en Ajustes |
 | 🎻 **Instrumentos en vivo** | Descarga opcional de unos 2 GB: la red neuronal Magenta RealTime 2 toca las notas de tu ritmo con sonido en vivo. Se activa y se apaga mientras suena la música. Antes, la app comprueba si tu ordenador puede con ella |
+| 🌍 **18 idiomas** | Español, inglés, ruso, alemán, francés, portugués, italiano, polaco, turco, ucraniano, neerlandés, indonesio, vietnamita, japonés, coreano, chino (simplificado y tradicional) e hindi. Puedes describir la música en cualquiera de ellos |
 | 🔄 **Se actualiza sola** | Las versiones nuevas llegan desde esta página y se instalan con un clic o solas, al salir del programa |
 
 ## Gratis y Plus
