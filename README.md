@@ -34,6 +34,9 @@ Press the disc and **Mubbset** starts composing. It writes drums, bass, chords a
 | 🎤 **Hum it** | Hold the microphone and hum a tune or beatbox: boom, ka, ts. It becomes a beat in your genre. Then fix it the same way, over the music. An experiment |
 | 💿 **The disc is the beat** | You see every hit before it sounds. Drag the disc sideways for a filter sweep, press Lift-off for a build-up |
 | 🌙 **DJ set** | Moves from genre to genre, or stays in one, for as long as you like. There is a sleep timer too |
+| 🏃 **Music for what you do** | Pick work, rest, sport, a party, the road or sleep, and the music keeps going by itself. Sport builds up step by step, sleep gets quieter and stops after an hour |
+| 🌧️ **Sounds around you** | Rain, sea, campfire, forest or night on top of any beat, with a volume of their own |
+| ⏭️ **Play your beats in a row** | Saved and liked beats go one after another without gaps, as one mix |
 | ⏯️ **Plays in the background** | Close the window and it keeps going from the tray. Media keys on your keyboard and headphones play, pause and skip |
 | 🔗 **Share a beat** | Send a short code in any chat. A friend pastes it and hears the same beat with your edits |
 | ✏️ **Edit everything** | Notes, chords, key, swing, sounds and effects of every layer. Lock the parts you like and regenerate the rest |

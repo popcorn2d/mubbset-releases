@@ -34,6 +34,9 @@ Aperte o disco e o **Mubbset** começa a compor. Ele escreve bateria, baixo, aco
 | 🎤 **Cantarole** | Segure o microfone e cantarole uma melodia ou faça beatbox: bum, ca, ts. Vira uma batida do seu gênero, e dá para corrigir do mesmo jeito, por cima da música. Em teste |
 | 💿 **O disco é a batida** | Você vê cada batida antes de ouvir. Arraste o disco para o lado para filtrar, aperte Decolagem para a subida |
 | 🌙 **DJ set** | Passa de um gênero a outro, ou fica em um só, pelo tempo que você quiser. Também há um timer |
+| 🏃 **Música para cada atividade** | Escolha trabalho, descanso, esporte, festa, estrada ou sono, e a música segue sozinha. No esporte ela ganha força aos poucos; no sono vai baixando e para depois de uma hora |
+| 🌧️ **Sons ao redor** | Chuva, mar, fogueira, floresta ou noite com qualquer batida, com volume próprio |
+| ⏭️ **Suas batidas em sequência** | As batidas salvas e as curtidas tocam uma após a outra, sem pausas, como um só mix |
 | ⏯️ **Toca em segundo plano** | Feche a janela e a música continua na bandeja. As teclas de mídia do teclado e do fone tocam, pausam e avançam |
 | 🔗 **Compartilhe a batida** | Envie um código curto em qualquer chat. Um amigo cola e ouve a mesma batida com as suas mudanças |
 | ✏️ **Edite tudo** | Notas, acordes, tom, swing, sons e efeitos de cada camada. Trave o que gostou e gere o resto de novo |

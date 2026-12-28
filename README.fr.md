@@ -34,6 +34,9 @@ Appuyez sur le disque et **Mubbset** se met à composer. Il écrit la batterie, 
 | 🎤 **Fredonnez-le** | Maintenez le micro et fredonnez une mélodie ou faites du beatbox : boum, ka, ts. Cela devient un beat de votre genre, que vous corrigez de la même façon, sur la musique. À l’essai |
 | 💿 **Le disque est le beat** | Vous voyez chaque coup avant de l’entendre. Tirez le disque sur le côté pour filtrer, Décollage lance la montée |
 | 🌙 **DJ set** | Passe d’un genre à l’autre, ou reste dans un seul, aussi longtemps que vous voulez. Il y a aussi une minuterie |
+| 🏃 **La musique de chaque moment** | Choisissez travail, détente, sport, fête, route ou sommeil, et la musique continue toute seule. Pour le sport elle monte peu à peu, pour le sommeil elle s’apaise et s’arrête au bout d’une heure |
+| 🌧️ **Sons d’ambiance** | Pluie, mer, feu de camp, forêt ou nuit avec tous les beats, avec leur propre volume |
+| ⏭️ **Vos beats enchaînés** | Les beats enregistrés et ceux que vous aimez se suivent sans pause, comme un seul mix |
 | ⏯️ **Joue en arrière-plan** | Fermez la fenêtre, la musique continue depuis la zone de notification. Les touches multimédia du clavier et du casque lancent, mettent en pause et passent au suivant |
 | 🔗 **Partager un beat** | Envoyez un code court dans n’importe quel chat. Un ami le colle et entend le même beat avec vos retouches |
 | ✏️ **Tout se modifie** | Notes, accords, tonalité, swing, sons et effets de chaque piste. Verrouillez ce qui vous plaît et régénérez le reste |
