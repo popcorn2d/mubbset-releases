@@ -47,6 +47,8 @@ Aperte o disco e o **Mubbset** começa a compor. Ele escreve bateria, baixo, aco
 | 🖼️ **Capa** | Uma imagem de 4000 por 4000 com o disco da sua batida, para serviços de música e posts, com o nosso logo ou sem ele, com o desenho da batida ou a sua foto |
 | 🧪 **Misturar duas batidas** | A bateria e o baixo ficam da batida que está tocando, a melodia e os acordes vêm de uma salva |
 | ⏯️ **Toca em segundo plano** | Feche a janela e a música continua na bandeja. As teclas de mídia do teclado e do fone tocam, pausam e avançam |
+| 👥 **Ouvir juntos** | Envie um link, e seu amigo ouve a mesma música que você no mesmo segundo, onde quer que esteja. Quando a sua batida muda, a dele muda também, e os intervalos de treino andam juntos |
+| ✍️ **Com o seu nome** | Escreva seu nome ou apelido uma vez, e ele aparece nos seus vídeos, nas suas capas e como artista nos seus MP3. O vídeo também pode levar uma frase sua |
 | 🔗 **Compartilhe a batida** | Envie um link em qualquer chat. Um amigo abre no Mubbset e ouve a mesma batida com as suas mudanças |
 | ✏️ **Edite tudo** | Notas, acordes, tom, swing, sons e efeitos de cada camada. Trave o que gostou e gere o resto de novo |
 | 🎙️ **Rap por cima da batida** | No trap, no drill e no phonk uma voz canta frases nossas no auge e na parte principal. Troque a frase, abaixe ou desligue |

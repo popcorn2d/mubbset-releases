@@ -47,6 +47,8 @@ Drück auf die Scheibe, und **Mubbset** beginnt zu komponieren. Es schreibt Drum
 | 🖼️ **Coverbild** | Ein Bild mit 4000 mal 4000 Pixeln und der Scheibe deines Beats, für Musikdienste und Posts, mit unserem Logo oder ohne, mit dem Muster des Beats oder deinem Foto |
 | 🧪 **Zwei Beats mischen** | Schlagzeug und Bass bleiben vom laufenden Beat, Melodie und Akkorde kommen von einem gespeicherten |
 | ⏯️ **Läuft im Hintergrund** | Schließ das Fenster, und die Musik läuft im Infobereich weiter. Medientasten an Tastatur und Kopfhörer starten, pausieren und springen weiter |
+| 👥 **Zusammen hören** | Schick einen Link, und deine Freunde hören dieselbe Musik wie du, in derselben Sekunde, egal wo sie sind. Wechselt dein Beat, wechselt er auch bei ihnen, und Trainingsintervalle laufen im Gleichschritt |
+| ✍️ **Mit deinem Namen** | Trag deinen Namen oder Spitznamen einmal ein, und er steht in deinen Videos, auf deinen Covern und als Interpret in deinen MP3s. Auch eine eigene Zeile passt ins Video |
 | 🔗 **Beat teilen** | Schick einen Link in einem beliebigen Chat. Wer ihn in Mubbset öffnet, hört denselben Beat mit deinen Änderungen |
 | ✏️ **Alles bearbeiten** | Noten, Akkorde, Tonart, Swing, Klänge und Effekte jeder Spur. Sperr, was dir gefällt, und lass den Rest neu spielen |
 | 🎙️ **Rap über dem Beat** | In Trap, Drill und Phonk rappt eine Stimme unsere eigenen Zeilen auf dem Höhepunkt und im Hauptteil. Zeile wechseln, leiser stellen oder ausschalten |

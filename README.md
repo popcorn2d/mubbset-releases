@@ -47,6 +47,8 @@ Press the disc and **Mubbset** starts composing. It writes drums, bass, chords a
 | 🖼️ **Cover picture** | A 4000 by 4000 picture with the disc of your beat for music services and posts, with our logo or without it, with the picture drawn by the beat or your own photo |
 | 🧪 **Mix two beats** | Keep the drums and bass of the beat that is playing and take the melody and chords from a saved one |
 | ⏯️ **Plays in the background** | Close the window and it keeps going from the tray. Media keys on your keyboard and headphones play, pause and skip |
+| 👥 **Listen together** | Send a link, and your friend hears the same music as you at the very same second, wherever they are. When your beat changes, theirs changes too, and workout intervals run in step |
+| ✍️ **Your name on it** | Add your name or nickname once, and it appears in your videos, on your covers and as the artist inside your MP3 files. Your own line can go into the video too |
 | 🔗 **Share a beat** | Send a link in any chat. A friend opens it in Mubbset and hears the same beat with your edits |
 | ✏️ **Edit everything** | Notes, chords, key, swing, sounds and effects of every layer. Lock the parts you like and regenerate the rest |
 | 🎙️ **Rap over the beat** | In trap, drill and phonk a voice reads our own lines at the peak and in the main part. Pick another line, turn it down or switch it off |
