@@ -33,11 +33,12 @@ Press the disc and **Mubbset** starts composing. It writes drums, bass, chords a
 | 💬 **Describe it in words** | “Rain, calm” or “hard techno 140, no melody”. Then “darker”, “faster”, “more space” to adjust what is playing |
 | 🎤 **Hum it** | Hold the microphone and hum a tune or beatbox: boom, ka, ts. It becomes a beat in your genre. Then fix it the same way, over the music. An experiment |
 | 🎧 **Like a song** | Play any song nearby or pick a file. Mubbset hears its tempo, rhythm and mood and writes a beat of its own in the same spirit. It copies neither the melody nor the sounds |
-| 🗣️ **Sing over the beat** | Sing or rap over your beat and save a track or a video with your own voice. Headphones sound cleaner, but without them the music from the speakers is taken out of the recording |
+| 🗣️ **Sing over the beat** | Sing or rap over your beat and save a track or a video with your own voice. Headphones sound cleaner, but without them the music from the speakers is taken out of the recording. It can also nudge your notes into tune and turn one recording into two voices or a choir |
 | 🥁 **Play along** | Five drums or eight notes under your fingers, right over the music, and every note fits the beat. Press Record, and your part stays in the beat, in rhythm |
 | 💿 **The disc is the beat** | You see every hit before it sounds. Drag the disc sideways for a filter sweep, press Lift-off for a build-up |
 | 🌙 **DJ set** | Moves from genre to genre, or stays in one, for as long as you like. There is a sleep timer too |
 | 🏃 **Music for what you do** | Pick work, rest, sport, a party, the road or sleep, and the music keeps going by itself. Sport builds up step by step, sleep gets quieter and stops after an hour. Work can have breaks: every 25 minutes the music turns calm for 5 |
+| ⏱️ **Workout intervals** | 20/10, 30/30, 40/20 or 60/30 seconds. The music hits exactly when it is time to push and goes calm while you rest, and the countdown is big enough to read from the floor |
 | 🌧️ **Sounds around you** | Rain, sea, campfire, forest or night on top of any beat, with a volume of their own |
 | ⏭️ **Play your beats in a row** | Saved and liked beats go one after another without gaps, as one mix |
 | 🎬 **Video of the beat** | A clip for Stories, TikTok and Shorts with the spinning disc and the picture drawn by the beat: 15, 30 or 60 seconds, vertical, square or wide |

@@ -33,11 +33,12 @@ Drück auf die Scheibe, und **Mubbset** beginnt zu komponieren. Es schreibt Drum
 | 💬 **Mit Worten beschreiben** | Eine Stimmung, eine Tätigkeit, ein Tempo oder „ohne Melodie“. Mit weiteren Worten passt du an, was gerade läuft |
 | 🎤 **Summ es vor** | Halte das Mikrofon und summe eine Melodie oder mach Beatbox: bum, ka, ts. Daraus wird ein Beat in deinem Genre, und genauso verbesserst du ihn über der Musik. Ein Versuch |
 | 🎧 **Wie ein Song** | Spiel in der Nähe einen beliebigen Song oder wähle eine Datei. Mubbset hört Tempo, Rhythmus und Stimmung und schreibt einen eigenen Beat im selben Geist. Melodie und Klänge kopiert es nicht |
-| 🗣️ **Über den Beat singen** | Sing oder rappe über deinen Beat und hol dir einen Track oder ein Video mit deiner eigenen Stimme. Mit Kopfhörern klingt es sauberer, aber auch ohne wird die Musik aus den Lautsprechern aus der Aufnahme entfernt |
+| 🗣️ **Über den Beat singen** | Sing oder rappe über deinen Beat und hol dir einen Track oder ein Video mit deiner eigenen Stimme. Mit Kopfhörern klingt es sauberer, aber auch ohne wird die Musik aus den Lautsprechern aus der Aufnahme entfernt. Schiefe Töne lassen sich geraderücken, und aus einer Aufnahme werden zwei Stimmen oder ein Chor |
 | 🥁 **Spiel mit** | Fünf Drums oder acht Töne unter deinen Fingern, direkt zur Musik, und jeder Ton passt zum Beat. Drück auf „Aufnehmen“, und dein Part bleibt im Beat, genau im Takt |
 | 💿 **Die Scheibe ist der Beat** | Du siehst jeden Schlag, bevor er klingt. Zieh die Scheibe seitlich für den Filter, Abheben startet den Aufbau |
 | 🌙 **DJ-Set** | Wechselt von Genre zu Genre oder bleibt bei einem, so lange du willst. Einen Sleep-Timer gibt es auch |
 | 🏃 **Musik für jede Aktivität** | Wähle Arbeit, Entspannen, Sport, Party, Unterwegs oder Schlaf, und die Musik läuft von selbst weiter. Beim Sport wird sie nach und nach kräftiger, beim Schlaf leiser, und nach einer Stunde hört sie auf. Für die Arbeit gibt es Pausen: alle 25 Minuten wird die Musik 5 Minuten lang ruhig |
+| ⏱️ **Intervalle fürs Training** | 20/10, 30/30, 40/20 oder 60/30 Sekunden. Die Musik legt genau dann los, wenn du Gas geben sollst, und wird in der Pause ruhig. Den Countdown siehst du auch vom Boden aus |
 | 🌧️ **Geräusche dazu** | Regen, Meer, Lagerfeuer, Wald oder Nacht zu jedem Beat, mit eigener Lautstärke |
 | ⏭️ **Deine Beats nacheinander** | Gespeicherte Beats und Lieblingsbeats laufen ohne Pause durch, wie ein einziger Mix |
 | 🎬 **Video zum Beat** | Ein Clip für Stories, TikTok und Shorts: Die Scheibe dreht sich, und der Beat zeichnet den Hintergrund. 15, 30 oder 60 Sekunden, hochkant, quadratisch oder breit |

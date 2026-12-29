@@ -33,11 +33,12 @@ Pulsa el disco y **Mubbset** empieza a componer. Escribe batería, bajo, acordes
 | 💬 **Descríbelo con palabras** | Un ambiente, una actividad, un tempo o «sin melodía». Después, con más palabras, ajustas lo que suena |
 | 🎤 **Tararéalo** | Mantén pulsado el micrófono y tararea una melodía o haz beatbox: bum, ca, ts. Se convierte en un ritmo de tu género, y puedes corregirlo igual, encima de la música. Función de prueba |
 | 🎧 **Como una canción** | Pon cerca cualquier canción o elige un archivo. Mubbset oye el tempo, el ritmo y el ambiente y compone su propio ritmo con el mismo espíritu. No copia ni la melodía ni los sonidos |
-| 🗣️ **Cantar sobre el ritmo** | Canta o rapea sobre tu ritmo y llévate una pista o un vídeo con tu propia voz. Con auriculares queda más limpio, pero sin ellos la música de los altavoces se quita de la grabación |
+| 🗣️ **Cantar sobre el ritmo** | Canta o rapea sobre tu ritmo y llévate una pista o un vídeo con tu propia voz. Con auriculares queda más limpio, pero sin ellos la música de los altavoces se quita de la grabación. También puede afinar las notas y convertir una sola grabación en dos voces o en un coro |
 | 🥁 **Toca encima** | Cinco percusiones u ocho notas bajo tus dedos, encima de la música, y todas encajan con el ritmo. Pulsa «Grabar», y lo que toques se queda en él, a compás |
 | 💿 **El disco es el ritmo** | Ves cada golpe antes de oírlo. Arrastra el disco de lado para filtrar, pulsa Despegue para la subida |
 | 🌙 **DJ set** | Pasa de un género a otro, o se queda en uno, todo el tiempo que quieras. También hay temporizador |
 | 🏃 **Música para cada actividad** | Elige trabajo, descanso, deporte, fiesta, viaje o sueño y la música seguirá sola. El deporte va ganando fuerza; el sueño se va apagando y se detiene en una hora. El trabajo puede tener pausas: cada 25 minutos la música se calma durante 5 |
+| ⏱️ **Intervalos para entrenar** | 20/10, 30/30, 40/20 o 60/30 segundos. La música golpea justo cuando toca esforzarse y se calma en el descanso, y la cuenta atrás se ve desde el suelo |
 | 🌧️ **Sonidos de fondo** | Lluvia, mar, hoguera, bosque o noche con cualquier ritmo y con su propio volumen |
 | ⏭️ **Tus ritmos seguidos** | Los ritmos guardados y los que te gustan suenan uno tras otro sin pausas, como una sola mezcla |
 | 🎬 **Vídeo del ritmo** | Un clip para Stories, TikTok y Shorts: el disco gira y el propio ritmo dibuja el fondo. De 15, 30 o 60 segundos, vertical, cuadrado o ancho |

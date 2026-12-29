@@ -33,11 +33,12 @@ Appuyez sur le disque et **Mubbset** se met à composer. Il écrit la batterie, 
 | 💬 **Décrivez avec des mots** | Une ambiance, une activité, un tempo ou « sans mélodie ». D’autres mots ajustent ensuite ce qui joue |
 | 🎤 **Fredonnez-le** | Maintenez le micro et fredonnez une mélodie ou faites du beatbox : boum, ka, ts. Cela devient un beat de votre genre, que vous corrigez de la même façon, sur la musique. À l’essai |
 | 🎧 **Comme un titre** | Passez un titre à côté ou choisissez un fichier. Mubbset entend le tempo, le rythme et l’ambiance et compose son propre beat dans le même esprit. Il ne copie ni la mélodie ni les sons |
-| 🗣️ **Chanter sur le beat** | Chantez ou rappez sur votre beat et repartez avec un morceau ou une vidéo avec votre propre voix. Avec un casque, le son est plus propre, mais sans casque la musique des enceintes est retirée de l’enregistrement |
+| 🗣️ **Chanter sur le beat** | Chantez ou rappez sur votre beat et repartez avec un morceau ou une vidéo avec votre propre voix. Avec un casque, le son est plus propre, mais sans casque la musique des enceintes est retirée de l’enregistrement. Les fausses notes se corrigent, et une seule prise peut devenir deux voix ou un chœur |
 | 🥁 **Jouez par-dessus** | Cinq percussions ou huit notes sous vos doigts, sur la musique, et toutes vont avec le beat. Appuyez sur « Enregistrer », et votre partie reste dans le beat, en rythme |
 | 💿 **Le disque est le beat** | Vous voyez chaque coup avant de l’entendre. Tirez le disque sur le côté pour filtrer, Décollage lance la montée |
 | 🌙 **DJ set** | Passe d’un genre à l’autre, ou reste dans un seul, aussi longtemps que vous voulez. Il y a aussi une minuterie |
 | 🏃 **La musique de chaque moment** | Choisissez travail, détente, sport, fête, route ou sommeil, et la musique continue toute seule. Pour le sport elle monte peu à peu, pour le sommeil elle s’apaise et s’arrête au bout d’une heure. Le travail peut avoir des pauses : toutes les 25 minutes, la musique se calme pendant 5 |
+| ⏱️ **Intervalles pour le sport** | 20/10, 30/30, 40/20 ou 60/30 secondes. La musique frappe pile au moment de l’effort et s’apaise pendant le repos, et le compte à rebours se lit depuis le sol |
 | 🌧️ **Sons d’ambiance** | Pluie, mer, feu de camp, forêt ou nuit avec tous les beats, avec leur propre volume |
 | ⏭️ **Vos beats enchaînés** | Les beats enregistrés et ceux que vous aimez se suivent sans pause, comme un seul mix |
 | 🎬 **Vidéo du beat** | Un clip pour les stories, TikTok et Shorts : le disque tourne et le beat dessine le fond. 15, 30 ou 60 secondes, vertical, carré ou large |
