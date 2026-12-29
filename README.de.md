@@ -110,7 +110,7 @@ Mubbset entsteht in der Freizeit. Ein Kaffee oder ein ⭐ hilft beim Wachsen.
 
 ## Feedback
 
-Fehler gefunden oder fehlt ein Genre? Eröffne ein [Issue](https://github.com/popcorn2d/mubbset-releases/issues).
+Fehler gefunden oder fehlt ein Genre? Eröffne ein [Issue](https://github.com/popcorn2d/mubbset-releases/issues) oder schreib an support@silzalab.com.
 
 ---
 

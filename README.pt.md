@@ -110,7 +110,7 @@ O Mubbset é feito nas horas vagas. Um café ou uma ⭐ ajuda a crescer.
 
 ## Opinião
 
-Achou um erro ou falta um gênero? Abra uma [issue](https://github.com/popcorn2d/mubbset-releases/issues).
+Achou um erro ou falta um gênero? Abra uma [issue](https://github.com/popcorn2d/mubbset-releases/issues) ou escreva para support@silzalab.com.
 
 ---
 

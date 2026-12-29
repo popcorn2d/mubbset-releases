@@ -110,7 +110,7 @@ Mubbset is made in spare time. A coffee or a ⭐ helps it grow.
 
 ## Feedback
 
-Found a bug or missing a genre? Open an [issue](https://github.com/popcorn2d/mubbset-releases/issues).
+Found a bug or missing a genre? Open an [issue](https://github.com/popcorn2d/mubbset-releases/issues) or write to support@silzalab.com.
 
 ---
 

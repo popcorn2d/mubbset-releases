@@ -110,7 +110,7 @@ Mubbset делается в свободное время. Кофе или ⭐ �
 
 ## Обратная связь
 
-Нашли ошибку или не хватает жанра? Напишите в [issues](https://github.com/popcorn2d/mubbset-releases/issues).
+Нашли ошибку или не хватает жанра? Напишите в [issues](https://github.com/popcorn2d/mubbset-releases/issues) или на support@silzalab.com.
 
 ---
 

@@ -110,7 +110,7 @@ Mubbset se hace en ratos libres. Un café o una ⭐ le ayudan a crecer.
 
 ## Comentarios
 
-¿Has encontrado un error o falta un género? Abre un [issue](https://github.com/popcorn2d/mubbset-releases/issues).
+¿Has encontrado un error o falta un género? Abre un [issue](https://github.com/popcorn2d/mubbset-releases/issues) o escribe a support@silzalab.com.
 
 ---
 
