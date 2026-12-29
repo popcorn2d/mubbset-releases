@@ -22,7 +22,7 @@
 Pulsa el disco y **Mubbset** empieza a componer. Escribe batería, bajo, acordes y melodía del género elegido y los desarrolla como una canción: subida, drop, pausa y un tema que vuelve. Déjalo sonar mientras trabajas, o abre la cuadrícula, cambia cualquier nota y llévate el resultado a tu DAW.
 
 <p align="center">
-  <img src="docs/es/main.png" width="860" alt="La ventana de Mubbset: géneros arriba y el disco girando a la derecha">
+  <img src="docs/es/main.png" width="860" alt="La ventana de Mubbset: a la izquierda el nombre del beat y los botones, a la derecha el disco girando">
 </p>
 
 ## Qué hace

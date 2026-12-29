@@ -22,7 +22,7 @@
 Appuyez sur le disque et **Mubbset** se met à composer. Il écrit la batterie, la basse, les accords et la mélodie du genre choisi, puis les développe comme une chanson : montée, drop, pause, thème qui revient. Laissez-le jouer pendant que vous travaillez, ou ouvrez la grille, changez n’importe quelle note et emportez le résultat dans votre DAW.
 
 <p align="center">
-  <img src="docs/fr/main.png" width="860" alt="La fenêtre de Mubbset : les genres en haut, le disque qui tourne à droite">
+  <img src="docs/fr/main.png" width="860" alt="La fenêtre de Mubbset : à gauche le nom du beat et les boutons, à droite le disque qui tourne">
 </p>
 
 ## Fonctions

@@ -22,7 +22,7 @@
 Drück auf die Scheibe, und **Mubbset** beginnt zu komponieren. Es schreibt Drums, Bass, Akkorde und Melodie im gewählten Genre und entwickelt sie wie einen Song: Aufbau, Drop, Pause und ein Thema, das wiederkehrt. Lass es beim Arbeiten laufen, oder öffne das Raster, ändere jede Note und nimm das Ergebnis mit in deine DAW.
 
 <p align="center">
-  <img src="docs/de/main.png" width="860" alt="Das Mubbset-Fenster: oben die Genres, rechts die drehende Scheibe">
+  <img src="docs/de/main.png" width="860" alt="Das Mubbset-Fenster: links der Name des Beats und die Tasten, rechts die drehende Scheibe">
 </p>
 
 ## Funktionen

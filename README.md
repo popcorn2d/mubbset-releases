@@ -22,7 +22,7 @@
 Press the disc and **Mubbset** starts composing. It writes drums, bass, chords and melody for the genre you picked, then develops them like a song: a build-up, a drop, a break, a hook that comes back. Leave it playing while you work, or open the grid, change any note and take the result to your DAW.
 
 <p align="center">
-  <img src="docs/en/main.png" width="860" alt="The Mubbset window: genres on top, the spinning disc on the right">
+  <img src="docs/en/main.png" width="860" alt="The Mubbset window: the name of the beat and the buttons on the left, the spinning disc on the right">
 </p>
 
 ## Features
