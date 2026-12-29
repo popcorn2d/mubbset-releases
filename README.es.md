@@ -34,12 +34,14 @@ Pulsa el disco y **Mubbset** empieza a componer. Escribe batería, bajo, acordes
 | 🎤 **Tararéalo** | Mantén pulsado el micrófono y tararea una melodía o haz beatbox: bum, ca, ts. Se convierte en un ritmo de tu género, y puedes corregirlo igual, encima de la música. Función de prueba |
 | 🎧 **Como una canción** | Pon cerca cualquier canción o elige un archivo. Mubbset oye el tempo, el ritmo y el ambiente y compone su propio ritmo con el mismo espíritu. No copia ni la melodía ni los sonidos |
 | 📷 **Ritmo a partir de una foto** | Elige una foto y obtén un ritmo con su mismo ánimo: tranquilo o duro, oscuro o luminoso. El disco y la pantalla toman los colores de la foto, y se quedan con el ritmo cuando lo compartes |
+| 📅 **Ritmo del día** | Cada día uno nuevo, el mismo para todos. Te espera como primera sugerencia bajo el campo de texto |
 | 🗣️ **Cantar sobre el ritmo** | Canta o rapea sobre tu ritmo y llévate una pista o un vídeo con tu propia voz. Con auriculares queda más limpio, pero sin ellos la música de los altavoces se quita de la grabación. También puede afinar las notas y convertir una sola grabación en dos voces o en un coro |
 | 🥁 **Toca encima** | Cinco percusiones u ocho notas bajo tus dedos, encima de la música, y todas encajan con el ritmo. Pulsa «Grabar», y lo que toques se queda en él, a compás |
 | 💿 **El disco es el ritmo** | Ves cada golpe antes de oírlo. Arrastra el disco de lado para filtrar, pulsa Despegue para la subida |
 | 🌙 **DJ set** | Pasa de un género a otro, o se queda en uno, todo el tiempo que quieras. También hay temporizador |
 | 🏃 **Música para cada actividad** | Elige trabajo, descanso, deporte, fiesta, viaje o sueño y la música seguirá sola. El deporte va ganando fuerza; el sueño se va apagando y se detiene en una hora. El trabajo puede tener pausas: cada 25 minutos la música se calma durante 5 |
 | ⏱️ **Intervalos para entrenar** | 20/10, 30/30, 40/20 o 60/30 segundos. La música golpea justo cuando toca esforzarse y se calma en el descanso, y la cuenta atrás se ve desde el suelo |
+| 👟 **Música a tu paso** | Elige el ritmo, de un paseo a una carrera rápida, o márcalo con el dedo, y cada paso caerá en la música. Los temas cambian, tu ritmo se mantiene. También funciona con los intervalos |
 | 🌧️ **Sonidos de fondo** | Lluvia, mar, hoguera, bosque o noche con cualquier ritmo y con su propio volumen |
 | ⏭️ **Tus ritmos seguidos** | Los ritmos guardados y los que te gustan suenan uno tras otro sin pausas, como una sola mezcla |
 | 🎬 **Vídeo del ritmo** | Un clip para Stories, TikTok y Shorts: el disco gira y el propio ritmo dibuja el fondo. De 15, 30 o 60 segundos, vertical, cuadrado o ancho. De fondo puedes poner tu foto |
@@ -52,7 +54,7 @@ Pulsa el disco y **Mubbset** empieza a componer. Escribe batería, bajo, acordes
 | 🔗 **Comparte un ritmo** | Envía un enlace por cualquier chat. Tu amigo lo abre en Mubbset y oye el mismo ritmo con tus cambios |
 | ✏️ **Edita todo** | Notas, acordes, tonalidad, swing, sonidos y efectos de cada capa. Bloquea lo que te guste y regenera el resto |
 | 🎙️ **Rap sobre el ritmo** | En trap, drill y phonk una voz rapea frases propias en el punto más alto y en la parte principal. Puedes cambiar la frase, bajarla o apagarla |
-| 📦 **Llévatelo** | Pista completa, loop sin cortes o DJ set de hasta 30 minutos, en MP3 con su propia portada o en WAV, capas separadas, MIDI para Ableton, FL Studio, Logic y GarageBand |
+| 📦 **Llévatelo** | Pista completa, loop sin cortes o DJ set de hasta una hora, en MP3 con su propia portada o en WAV, capas separadas, MIDI para Ableton, FL Studio, Logic y GarageBand |
 | 🎯 **Aprende tu gusto** | Di cuál de dos ritmos te gusta más y los siguientes se le parecerán. O arrastra el disco: más duro, más tranquilo, más oscuro o más claro mientras suena |
 | 🎨 **El ritmo dibuja el fondo** | Seis dibujos hechos con las notas de tu ritmo, que se mueven con su sonido, o uno propio que montas en Ajustes |
 | 🎻 **Instrumentos en vivo** | Descarga opcional de unos 2 GB: la red neuronal Magenta RealTime 2 toca las notas de tu ritmo con sonido en vivo. Se activa y se apaga mientras suena la música. Antes, la app comprueba si tu ordenador puede con ella |

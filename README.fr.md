@@ -34,12 +34,14 @@ Appuyez sur le disque et **Mubbset** se met à composer. Il écrit la batterie, 
 | 🎤 **Fredonnez-le** | Maintenez le micro et fredonnez une mélodie ou faites du beatbox : boum, ka, ts. Cela devient un beat de votre genre, que vous corrigez de la même façon, sur la musique. À l’essai |
 | 🎧 **Comme un titre** | Passez un titre à côté ou choisissez un fichier. Mubbset entend le tempo, le rythme et l’ambiance et compose son propre beat dans le même esprit. Il ne copie ni la mélodie ni les sons |
 | 📷 **Un beat d’après une photo** | Choisissez une photo et obtenez un beat qui a la même humeur : calme ou dur, sombre ou lumineux. Le disque et l’écran prennent les couleurs de la photo, et elles restent avec le beat quand vous le partagez |
+| 📅 **Beat du jour** | Un nouveau chaque jour, le même pour tout le monde. Il vous attend en première suggestion sous le champ de texte |
 | 🗣️ **Chanter sur le beat** | Chantez ou rappez sur votre beat et repartez avec un morceau ou une vidéo avec votre propre voix. Avec un casque, le son est plus propre, mais sans casque la musique des enceintes est retirée de l’enregistrement. Les fausses notes se corrigent, et une seule prise peut devenir deux voix ou un chœur |
 | 🥁 **Jouez par-dessus** | Cinq percussions ou huit notes sous vos doigts, sur la musique, et toutes vont avec le beat. Appuyez sur « Enregistrer », et votre partie reste dans le beat, en rythme |
 | 💿 **Le disque est le beat** | Vous voyez chaque coup avant de l’entendre. Tirez le disque sur le côté pour filtrer, Décollage lance la montée |
 | 🌙 **DJ set** | Passe d’un genre à l’autre, ou reste dans un seul, aussi longtemps que vous voulez. Il y a aussi une minuterie |
 | 🏃 **La musique de chaque moment** | Choisissez travail, détente, sport, fête, route ou sommeil, et la musique continue toute seule. Pour le sport elle monte peu à peu, pour le sommeil elle s’apaise et s’arrête au bout d’une heure. Le travail peut avoir des pauses : toutes les 25 minutes, la musique se calme pendant 5 |
 | ⏱️ **Intervalles pour le sport** | 20/10, 30/30, 40/20 ou 60/30 secondes. La musique frappe pile au moment de l’effort et s’apaise pendant le repos, et le compte à rebours se lit depuis le sol |
+| 👟 **La musique à votre pas** | Choisissez votre rythme, de la marche à la course rapide, ou tapez-le du doigt, et chaque pas tombe sur le temps. Les beats changent, votre rythme reste. Fonctionne aussi avec les intervalles |
 | 🌧️ **Sons d’ambiance** | Pluie, mer, feu de camp, forêt ou nuit avec tous les beats, avec leur propre volume |
 | ⏭️ **Vos beats enchaînés** | Les beats enregistrés et ceux que vous aimez se suivent sans pause, comme un seul mix |
 | 🎬 **Vidéo du beat** | Un clip pour les stories, TikTok et Shorts : le disque tourne et le beat dessine le fond. 15, 30 ou 60 secondes, vertical, carré ou large. Votre photo peut servir de fond |
@@ -52,7 +54,7 @@ Appuyez sur le disque et **Mubbset** se met à composer. Il écrit la batterie, 
 | 🔗 **Partager un beat** | Envoyez un lien dans n’importe quel chat. Un ami l’ouvre dans Mubbset et entend le même beat avec vos retouches |
 | ✏️ **Tout se modifie** | Notes, accords, tonalité, swing, sons et effets de chaque piste. Verrouillez ce qui vous plaît et régénérez le reste |
 | 🎙️ **Du rap sur le beat** | En trap, drill et phonk, une voix rappe nos propres phrases au sommet et dans la partie principale. Changez de phrase, baissez-la ou coupez-la |
-| 📦 **À emporter** | Morceau entier, boucle sans coupure ou DJ set jusqu’à 30 minutes, en MP3 avec sa pochette ou en WAV, pistes séparées, MIDI pour Ableton, FL Studio, Logic et GarageBand |
+| 📦 **À emporter** | Morceau entier, boucle sans coupure ou DJ set jusqu’à une heure, en MP3 avec sa pochette ou en WAV, pistes séparées, MIDI pour Ableton, FL Studio, Logic et GarageBand |
 | 🎯 **Apprend vos goûts** | Dites lequel de deux beats vous plaît le plus, et les suivants lui ressembleront. Ou tirez le disque : plus dur, plus calme, plus sombre ou plus clair pendant la musique |
 | 🎨 **Le beat dessine le fond** | Six dessins faits des notes du beat, qui bougent avec le son, ou le vôtre, à composer dans les réglages |
 | 🎻 **Instruments live** | Téléchargement facultatif d’environ 2 Go : le réseau de neurones Magenta RealTime 2 joue les notes de votre beat avec un son live. S’active et se coupe pendant la musique. L’app vérifie d’abord si votre ordinateur en est capable |

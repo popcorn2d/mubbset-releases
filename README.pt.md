@@ -34,12 +34,14 @@ Aperte o disco e o **Mubbset** começa a compor. Ele escreve bateria, baixo, aco
 | 🎤 **Cantarole** | Segure o microfone e cantarole uma melodia ou faça beatbox: bum, ca, ts. Vira uma batida do seu gênero, e dá para corrigir do mesmo jeito, por cima da música. Em teste |
 | 🎧 **Como uma música** | Toque qualquer música por perto ou escolha um arquivo. O Mubbset ouve o tempo, o ritmo e o clima e compõe uma batida própria no mesmo espírito. Ele não copia nem a melodia nem os sons |
 | 📷 **Batida a partir de uma foto** | Escolha uma foto e receba uma batida com o mesmo clima: calma ou pesada, escura ou clara. O disco e a tela pegam as cores da foto, e elas ficam com a batida quando você compartilha |
+| 📅 **Batida do dia** | Uma nova a cada dia, a mesma para todos. Ela espera como primeira sugestão abaixo do campo de texto |
 | 🗣️ **Cantar sobre a batida** | Cante ou faça um rap sobre a sua batida e leve uma faixa ou um vídeo com a sua própria voz. Com fones fica mais limpo, mas sem eles a música das caixas de som é retirada da gravação. Dá também para afinar as notas e transformar uma gravação em duas vozes ou em um coro |
 | 🥁 **Toque junto** | Cinco peças de bateria ou oito notas sob os seus dedos, por cima da música, e todas combinam com a batida. Aperte “Gravar”, e o que você tocar fica na batida, no ritmo |
 | 💿 **O disco é a batida** | Você vê cada batida antes de ouvir. Arraste o disco para o lado para filtrar, aperte Decolagem para a subida |
 | 🌙 **DJ set** | Passa de um gênero a outro, ou fica em um só, pelo tempo que você quiser. Também há um timer |
 | 🏃 **Música para cada atividade** | Escolha trabalho, descanso, esporte, festa, estrada ou sono, e a música segue sozinha. No esporte ela ganha força aos poucos; no sono vai baixando e para depois de uma hora. O trabalho pode ter pausas: a cada 25 minutos a música se acalma por 5 |
 | ⏱️ **Intervalos para treinar** | 20/10, 30/30, 40/20 ou 60/30 segundos. A música bate exatamente na hora do esforço e se acalma no descanso, e a contagem na tela dá para ver do chão |
+| 👟 **Música no seu passo** | Escolha o ritmo, da caminhada à corrida rápida, ou marque o seu com o dedo, e cada passo cai na batida. As batidas mudam, o ritmo fica. Funciona também com os intervalos |
 | 🌧️ **Sons ao redor** | Chuva, mar, fogueira, floresta ou noite com qualquer batida, com volume próprio |
 | ⏭️ **Suas batidas em sequência** | As batidas salvas e as curtidas tocam uma após a outra, sem pausas, como um só mix |
 | 🎬 **Vídeo da batida** | Um clipe para Stories, TikTok e Shorts: o disco gira e a própria batida desenha o fundo. 15, 30 ou 60 segundos, vertical, quadrado ou largo. A sua foto pode ser o fundo |
@@ -52,7 +54,7 @@ Aperte o disco e o **Mubbset** começa a compor. Ele escreve bateria, baixo, aco
 | 🔗 **Compartilhe a batida** | Envie um link em qualquer chat. Um amigo abre no Mubbset e ouve a mesma batida com as suas mudanças |
 | ✏️ **Edite tudo** | Notas, acordes, tom, swing, sons e efeitos de cada camada. Trave o que gostou e gere o resto de novo |
 | 🎙️ **Rap por cima da batida** | No trap, no drill e no phonk uma voz canta frases nossas no auge e na parte principal. Troque a frase, abaixe ou desligue |
-| 📦 **Leve com você** | Faixa inteira, loop sem emendas ou DJ set de até 30 minutos, em MP3 com capa própria ou em WAV, camadas separadas, MIDI para Ableton, FL Studio, Logic e GarageBand |
+| 📦 **Leve com você** | Faixa inteira, loop sem emendas ou DJ set de até uma hora, em MP3 com capa própria ou em WAV, camadas separadas, MIDI para Ableton, FL Studio, Logic e GarageBand |
 | 🎯 **Aprende o seu gosto** | Diga qual de duas batidas você prefere, e as próximas serão parecidas. Ou arraste o disco: mais pesado, mais calmo, mais escuro ou mais claro com a música tocando |
 | 🎨 **A batida desenha o fundo** | Seis desenhos feitos das notas da batida, que se movem com o som, ou um seu, montado nas configurações |
 | 🎻 **Instrumentos ao vivo** | Download opcional de cerca de 2 GB: a rede neural Magenta RealTime 2 toca as notas da sua batida com som ao vivo. Liga e desliga com a música tocando. Antes, o app verifica se o seu computador dá conta |
