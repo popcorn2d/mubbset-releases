@@ -15,7 +15,7 @@
 
 ### [⬇️ Baixar](#download) · [▶️ Ouvir no navegador](https://mubbset.silzalab.com/pt)
 
-<a href="https://mubbset.silzalab.com/pt"><img src="docs/disc.gif" width="640" alt="O disco é a própria batida: uma volta são dois compassos"></a>
+<a href="https://mubbset.silzalab.com/pt"><img src="docs/disc.webp" width="640" alt="O disco é a própria batida: uma volta são dois compassos"></a>
 
 </div>
 

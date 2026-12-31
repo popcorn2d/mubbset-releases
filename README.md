@@ -15,7 +15,7 @@
 
 ### [⬇️ Download](#download) · [▶️ Listen in your browser](https://mubbset.silzalab.com/en)
 
-<a href="https://mubbset.silzalab.com/en"><img src="docs/disc.gif" width="640" alt="The disc is the beat itself: a full turn is two bars"></a>
+<a href="https://mubbset.silzalab.com/en"><img src="docs/disc.webp" width="640" alt="The disc is the beat itself: a full turn is two bars"></a>
 
 </div>
 

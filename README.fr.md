@@ -15,7 +15,7 @@
 
 ### [⬇️ Télécharger](#download) · [▶️ Écouter dans le navigateur](https://mubbset.silzalab.com/fr)
 
-<a href="https://mubbset.silzalab.com/fr"><img src="docs/disc.gif" width="640" alt="Le disque est le beat lui-même : un tour fait deux mesures"></a>
+<a href="https://mubbset.silzalab.com/fr"><img src="docs/disc.webp" width="640" alt="Le disque est le beat lui-même : un tour fait deux mesures"></a>
 
 </div>
 

@@ -15,7 +15,7 @@
 
 ### [⬇️ Descargar](#download) · [▶️ Escuchar en el navegador](https://mubbset.silzalab.com/es)
 
-<a href="https://mubbset.silzalab.com/es"><img src="docs/disc.gif" width="640" alt="El disco es el propio ritmo: una vuelta son dos compases"></a>
+<a href="https://mubbset.silzalab.com/es"><img src="docs/disc.webp" width="640" alt="El disco es el propio ritmo: una vuelta son dos compases"></a>
 
 </div>
 

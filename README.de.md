@@ -15,7 +15,7 @@
 
 ### [⬇️ Herunterladen](#download) · [▶️ Im Browser anhören](https://mubbset.silzalab.com/de)
 
-<a href="https://mubbset.silzalab.com/de"><img src="docs/disc.gif" width="640" alt="Die Scheibe ist der Beat selbst: eine Umdrehung sind zwei Takte"></a>
+<a href="https://mubbset.silzalab.com/de"><img src="docs/disc.webp" width="640" alt="Die Scheibe ist der Beat selbst: eine Umdrehung sind zwei Takte"></a>
 
 </div>
 

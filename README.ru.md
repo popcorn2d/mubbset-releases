@@ -15,7 +15,7 @@
 
 ### [⬇️ Скачать](#download) · [▶️ Послушать в браузере](https://mubbset.silzalab.com/ru)
 
-<a href="https://mubbset.silzalab.com/ru"><img src="docs/disc.gif" width="640" alt="На диске нарисован сам бит: полный оборот это два такта"></a>
+<a href="https://mubbset.silzalab.com/ru"><img src="docs/disc.webp" width="640" alt="На диске нарисован сам бит: полный оборот это два такта"></a>
 
 </div>
 
