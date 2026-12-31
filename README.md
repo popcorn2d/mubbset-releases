@@ -22,7 +22,7 @@
 Press the disc and **Mubbset** starts composing. It writes drums, bass, chords and melody for the genre you picked, then develops them like a song: a build-up, a drop, a break, a hook that comes back. Leave it playing while you work, or open the grid, change any note and take the result to your DAW.
 
 <p align="center">
-  <img src="docs/en/main.png" width="860" alt="The Mubbset window: the name of the beat and the buttons on the left, the spinning disc on the right">
+  <img src="docs/en/main.webp" width="860" alt="The Mubbset window: the name of the beat and the buttons on the left, the spinning disc on the right">
 </p>
 
 ## Features
@@ -30,7 +30,7 @@ Press the disc and **Mubbset** starts composing. It writes drums, bass, chords a
 |   |   |
 |---|---|
 | 🎛️ **20 genres** | House, techno, drum & bass, garage, trance, phonk, trap, amapiano, dubstep, synthwave, lo-fi, ambient and more |
-| 💬 **Describe it in words** | “Rain, calm” or “hard techno 140, no melody”. Then “darker”, “faster”, “more space” to adjust what is playing |
+| 💬 **Describe it in words** | “Rain, calm” or “hard techno 140, no melody”. Then “darker”, “slow down”, “add piano” or “remove the bass” to change what is playing |
 | 🎤 **Hum it** | Hold the microphone and hum a tune or beatbox: boom, ka, ts. It becomes a beat in your genre. Then fix it the same way, over the music. An experiment |
 | 🎧 **Like a song** | Play any song nearby or pick a file. Mubbset hears its tempo, rhythm and mood and writes a beat of its own in the same spirit. It copies neither the melody nor the sounds |
 | 📷 **Beat from a photo** | Pick a photo and get a beat that matches its mood: calm or hard, dark or bright. The disc and the screen take the colors of the photo, and they stay with the beat when you share it |
@@ -39,10 +39,10 @@ Press the disc and **Mubbset** starts composing. It writes drums, bass, chords a
 | 🥁 **Play along** | Five drums or eight notes under your fingers, right over the music, and every note fits the beat. Press Record, and your part stays in the beat, in rhythm |
 | 💿 **The disc is the beat** | You see every hit before it sounds. Drag the disc sideways for a filter sweep, press Lift-off for a build-up |
 | 🌙 **DJ set** | Moves from genre to genre, or stays in one, for as long as you like. There is a sleep timer too |
-| 🏃 **Music for what you do** | Pick work, rest, sport, a party, the road or sleep, and the music keeps going by itself. Sport builds up step by step, sleep gets quieter and stops after an hour. Work can have breaks: every 25 minutes the music turns calm for 5 |
+| 🏃 **Music for what you do** | Pick work, rest, sport, a party, the road or sleep, and the music keeps going by itself. Sport builds up step by step. Sleep has its own music with no drums, only long soft sounds and surf or rain; it gets quieter and stops after an hour. Work can have breaks: every 25 minutes the music turns calm for 5 |
 | ⏱️ **Workout intervals** | 20/10, 30/30, 40/20 or 60/30 seconds. The music hits exactly when it is time to push and goes calm while you rest, and the countdown is big enough to read from the floor |
 | 👟 **In step with your run** | Pick a pace from an easy walk to a fast run, or tap your own with a finger, and every step lands on the beat. The beats change, the pace stays. Works together with intervals |
-| 🌧️ **Sounds around you** | Rain, sea, campfire, forest or night on top of any beat, with a volume of their own |
+| 🌧️ **Sounds around you** | Rain, a distant storm, sea, brook, wind, campfire, forest or night on top of any beat, with a volume of their own |
 | ⏭️ **Play your beats in a row** | Saved and liked beats go one after another without gaps, as one mix |
 | 🎬 **Video of the beat** | A clip for Stories, TikTok and Shorts with the spinning disc and the picture drawn by the beat: 15, 30 or 60 seconds, vertical, square or wide. Your own photo can be the background |
 | 🎼 **Music for your video** | A track exactly as long as your video, from 10 seconds to 10 minutes, with a real ending instead of a cut. Type the length or pick the video: it stays on your computer |
@@ -63,11 +63,11 @@ Press the disc and **Mubbset** starts composing. It writes drums, bass, chords a
 
 ## Free and Plus
 
-The app is free to download. Five genres work in full without paying, the other fifteen play one ready loop so you can hear them. **Mubbset Plus** opens everything. It comes with any paid tier on [Boosty](https://boosty.to/popcorn2d) or a monthly membership on [Ko-fi](https://ko-fi.com/popcorn2d) and covers two computers.
+The app is free to download. Five genres and the music for sleep work in full without paying, the other fifteen play one ready loop so you can hear them. **Mubbset Plus** opens everything. It comes with any paid tier on [Boosty](https://boosty.to/popcorn2d) or a monthly membership on [Ko-fi](https://ko-fi.com/popcorn2d) and covers two computers.
 
 |   | Free | Plus |
 |---|:---:|:---:|
-| House, techno, lo-fi, ambient and trap: everything included | ✅ | ✅ |
+| House, techno, lo-fi, ambient, trap and the music for sleep: everything included | ✅ | ✅ |
 | The other 15 genres: rebuild, edit, export | one loop to try | ✅ |
 
 ## Can I use the music?
@@ -78,7 +78,7 @@ Yes, in your videos, games and recordings, paid ones too. We ask for no royaltie
 
 | | |
 |---|---|
-| <img src="docs/en/edit.png" alt="The grid with the notes of every layer"> | <img src="docs/en/dark.png" alt="Dark theme"> |
+| <img src="docs/en/edit.webp" alt="The grid with the notes of every layer"> | <img src="docs/en/dark.webp" alt="Dark theme"> |
 | The grid with the notes of every layer | Dark theme |
 
 <a name="download"></a>

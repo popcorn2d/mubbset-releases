@@ -22,7 +22,7 @@
 Aperte o disco e o **Mubbset** começa a compor. Ele escreve bateria, baixo, acordes e melodia do gênero escolhido e desenvolve tudo como uma música: subida, drop, pausa e um tema que volta. Deixe tocando enquanto trabalha, ou abra a grade, mude qualquer nota e leve o resultado para a sua DAW.
 
 <p align="center">
-  <img src="docs/pt/main.png" width="860" alt="A janela do Mubbset: à esquerda o nome da batida e os botões, à direita o disco girando">
+  <img src="docs/pt/main.webp" width="860" alt="A janela do Mubbset: à esquerda o nome da batida e os botões, à direita o disco girando">
 </p>
 
 ## O que faz
@@ -30,7 +30,7 @@ Aperte o disco e o **Mubbset** começa a compor. Ele escreve bateria, baixo, aco
 |   |   |
 |---|---|
 | 🎛️ **20 gêneros** | House, techno, drum & bass, garage, trance, phonk, trap, amapiano, dubstep, synthwave, lo-fi, ambient e mais |
-| 💬 **Descreva com palavras** | Um clima, uma atividade, um andamento ou “sem melodia”. Depois, com mais palavras, você ajusta o que está tocando |
+| 💬 **Descreva com palavras** | Um clima, uma atividade, um andamento ou “sem melodia”. Depois, “mais lento”, “adiciona piano” ou “tira o baixo” mudam o que está tocando |
 | 🎤 **Cantarole** | Segure o microfone e cantarole uma melodia ou faça beatbox: bum, ca, ts. Vira uma batida do seu gênero, e dá para corrigir do mesmo jeito, por cima da música. Em teste |
 | 🎧 **Como uma música** | Toque qualquer música por perto ou escolha um arquivo. O Mubbset ouve o tempo, o ritmo e o clima e compõe uma batida própria no mesmo espírito. Ele não copia nem a melodia nem os sons |
 | 📷 **Batida a partir de uma foto** | Escolha uma foto e receba uma batida com o mesmo clima: calma ou pesada, escura ou clara. O disco e a tela pegam as cores da foto, e elas ficam com a batida quando você compartilha |
@@ -39,10 +39,10 @@ Aperte o disco e o **Mubbset** começa a compor. Ele escreve bateria, baixo, aco
 | 🥁 **Toque junto** | Cinco peças de bateria ou oito notas sob os seus dedos, por cima da música, e todas combinam com a batida. Aperte “Gravar”, e o que você tocar fica na batida, no ritmo |
 | 💿 **O disco é a batida** | Você vê cada batida antes de ouvir. Arraste o disco para o lado para filtrar, aperte Decolagem para a subida |
 | 🌙 **DJ set** | Passa de um gênero a outro, ou fica em um só, pelo tempo que você quiser. Também há um timer |
-| 🏃 **Música para cada atividade** | Escolha trabalho, descanso, esporte, festa, estrada ou sono, e a música segue sozinha. No esporte ela ganha força aos poucos; no sono vai baixando e para depois de uma hora. O trabalho pode ter pausas: a cada 25 minutos a música se acalma por 5 |
+| 🏃 **Música para cada atividade** | Escolha trabalho, descanso, esporte, festa, estrada ou sono, e a música segue sozinha. No esporte ela ganha força aos poucos. Para dormir há uma música própria, sem bateria, com sons longos e suaves e ondas ou chuva; ela vai baixando e para depois de uma hora. O trabalho pode ter pausas: a cada 25 minutos a música se acalma por 5 |
 | ⏱️ **Intervalos para treinar** | 20/10, 30/30, 40/20 ou 60/30 segundos. A música bate exatamente na hora do esforço e se acalma no descanso, e a contagem na tela dá para ver do chão |
 | 👟 **Música no seu passo** | Escolha o ritmo, da caminhada à corrida rápida, ou marque o seu com o dedo, e cada passo cai na batida. As batidas mudam, o ritmo fica. Funciona também com os intervalos |
-| 🌧️ **Sons ao redor** | Chuva, mar, fogueira, floresta ou noite com qualquer batida, com volume próprio |
+| 🌧️ **Sons ao redor** | Chuva, trovoada distante, mar, riacho, vento, fogueira, floresta ou noite com qualquer batida, com volume próprio |
 | ⏭️ **Suas batidas em sequência** | As batidas salvas e as curtidas tocam uma após a outra, sem pausas, como um só mix |
 | 🎬 **Vídeo da batida** | Um clipe para Stories, TikTok e Shorts: o disco gira e a própria batida desenha o fundo. 15, 30 ou 60 segundos, vertical, quadrado ou largo. A sua foto pode ser o fundo |
 | 🎼 **Música para o seu vídeo** | Exatamente a duração do seu vídeo, de 10 segundos a 10 minutos, com um final de verdade em vez de um corte. Digite a duração ou escolha o vídeo: ele fica no seu computador |
@@ -63,11 +63,11 @@ Aperte o disco e o **Mubbset** começa a compor. Ele escreve bateria, baixo, aco
 
 ## Grátis e Plus
 
-O app é gratuito para baixar. Cinco gêneros funcionam por completo sem pagar, os outros quinze tocam um loop de amostra. O **Mubbset Plus** libera tudo. Ele vem com qualquer nível pago no [Boosty](https://boosty.to/popcorn2d) ou uma assinatura mensal no [Ko-fi](https://ko-fi.com/popcorn2d) e vale para dois computadores.
+O app é gratuito para baixar. Cinco gêneros e a música para dormir funcionam por completo sem pagar, os outros quinze tocam um loop de amostra. O **Mubbset Plus** libera tudo. Ele vem com qualquer nível pago no [Boosty](https://boosty.to/popcorn2d) ou uma assinatura mensal no [Ko-fi](https://ko-fi.com/popcorn2d) e vale para dois computadores.
 
 |   | Grátis | Plus |
 |---|:---:|:---:|
-| House, techno, lo-fi, ambient e trap: tudo incluído | ✅ | ✅ |
+| House, techno, lo-fi, ambient, trap e a música para dormir: tudo incluído | ✅ | ✅ |
 | Os outros 15 gêneros: refazer, editar, exportar | um loop de amostra | ✅ |
 
 ## Posso usar a música?
@@ -78,7 +78,7 @@ Sim, nos seus vídeos, jogos e gravações, também nos pagos. Não cobramos roy
 
 | | |
 |---|---|
-| <img src="docs/pt/edit.png" alt="A grade com as notas de cada camada"> | <img src="docs/pt/dark.png" alt="Tema escuro"> |
+| <img src="docs/pt/edit.webp" alt="A grade com as notas de cada camada"> | <img src="docs/pt/dark.webp" alt="Tema escuro"> |
 | A grade com as notas de cada camada | Tema escuro |
 
 <a name="download"></a>

@@ -22,7 +22,7 @@
 Appuyez sur le disque et **Mubbset** se met à composer. Il écrit la batterie, la basse, les accords et la mélodie du genre choisi, puis les développe comme une chanson : montée, drop, pause, thème qui revient. Laissez-le jouer pendant que vous travaillez, ou ouvrez la grille, changez n’importe quelle note et emportez le résultat dans votre DAW.
 
 <p align="center">
-  <img src="docs/fr/main.png" width="860" alt="La fenêtre de Mubbset : à gauche le nom du beat et les boutons, à droite le disque qui tourne">
+  <img src="docs/fr/main.webp" width="860" alt="La fenêtre de Mubbset : à gauche le nom du beat et les boutons, à droite le disque qui tourne">
 </p>
 
 ## Fonctions
@@ -30,7 +30,7 @@ Appuyez sur le disque et **Mubbset** se met à composer. Il écrit la batterie, 
 |   |   |
 |---|---|
 | 🎛️ **20 genres** | House, techno, drum & bass, garage, trance, phonk, trap, amapiano, dubstep, synthwave, lo-fi, ambient et d’autres |
-| 💬 **Décrivez avec des mots** | Une ambiance, une activité, un tempo ou « sans mélodie ». D’autres mots ajustent ensuite ce qui joue |
+| 💬 **Décrivez avec des mots** | Une ambiance, une activité, un tempo ou « sans mélodie ». Ensuite, « ralentis », « ajoute du piano » ou « enlève la basse » changent ce qui joue |
 | 🎤 **Fredonnez-le** | Maintenez le micro et fredonnez une mélodie ou faites du beatbox : boum, ka, ts. Cela devient un beat de votre genre, que vous corrigez de la même façon, sur la musique. À l’essai |
 | 🎧 **Comme un titre** | Passez un titre à côté ou choisissez un fichier. Mubbset entend le tempo, le rythme et l’ambiance et compose son propre beat dans le même esprit. Il ne copie ni la mélodie ni les sons |
 | 📷 **Un beat d’après une photo** | Choisissez une photo et obtenez un beat qui a la même humeur : calme ou dur, sombre ou lumineux. Le disque et l’écran prennent les couleurs de la photo, et elles restent avec le beat quand vous le partagez |
@@ -39,10 +39,10 @@ Appuyez sur le disque et **Mubbset** se met à composer. Il écrit la batterie, 
 | 🥁 **Jouez par-dessus** | Cinq percussions ou huit notes sous vos doigts, sur la musique, et toutes vont avec le beat. Appuyez sur « Enregistrer », et votre partie reste dans le beat, en rythme |
 | 💿 **Le disque est le beat** | Vous voyez chaque coup avant de l’entendre. Tirez le disque sur le côté pour filtrer, Décollage lance la montée |
 | 🌙 **DJ set** | Passe d’un genre à l’autre, ou reste dans un seul, aussi longtemps que vous voulez. Il y a aussi une minuterie |
-| 🏃 **La musique de chaque moment** | Choisissez travail, détente, sport, fête, route ou sommeil, et la musique continue toute seule. Pour le sport elle monte peu à peu, pour le sommeil elle s’apaise et s’arrête au bout d’une heure. Le travail peut avoir des pauses : toutes les 25 minutes, la musique se calme pendant 5 |
+| 🏃 **La musique de chaque moment** | Choisissez travail, détente, sport, fête, route ou sommeil, et la musique continue toute seule. Pour le sport elle monte peu à peu. Pour dormir, une musique à part, sans batterie, avec des sons longs et doux et les vagues ou la pluie ; elle s’apaise et s’arrête au bout d’une heure. Le travail peut avoir des pauses : toutes les 25 minutes, la musique se calme pendant 5 |
 | ⏱️ **Intervalles pour le sport** | 20/10, 30/30, 40/20 ou 60/30 secondes. La musique frappe pile au moment de l’effort et s’apaise pendant le repos, et le compte à rebours se lit depuis le sol |
 | 👟 **La musique à votre pas** | Choisissez votre rythme, de la marche à la course rapide, ou tapez-le du doigt, et chaque pas tombe sur le temps. Les beats changent, votre rythme reste. Fonctionne aussi avec les intervalles |
-| 🌧️ **Sons d’ambiance** | Pluie, mer, feu de camp, forêt ou nuit avec tous les beats, avec leur propre volume |
+| 🌧️ **Sons d’ambiance** | Pluie, orage lointain, mer, ruisseau, vent, feu de camp, forêt ou nuit avec tous les beats, avec leur propre volume |
 | ⏭️ **Vos beats enchaînés** | Les beats enregistrés et ceux que vous aimez se suivent sans pause, comme un seul mix |
 | 🎬 **Vidéo du beat** | Un clip pour les stories, TikTok et Shorts : le disque tourne et le beat dessine le fond. 15, 30 ou 60 secondes, vertical, carré ou large. Votre photo peut servir de fond |
 | 🎼 **De la musique pour votre vidéo** | Exactement la durée de votre vidéo, de 10 secondes à 10 minutes, avec une vraie fin au lieu d’une coupure. Indiquez la durée ou choisissez la vidéo : elle reste sur votre ordinateur |
@@ -63,11 +63,11 @@ Appuyez sur le disque et **Mubbset** se met à composer. Il écrit la batterie, 
 
 ## Gratuit et Plus
 
-L’app se télécharge gratuitement. Cinq genres sont complets sans payer, les quinze autres jouent une boucle d’essai. **Mubbset Plus** ouvre tout. Il est inclus dans tout niveau payant sur [Boosty](https://boosty.to/popcorn2d) ou un abonnement mensuel sur [Ko-fi](https://ko-fi.com/popcorn2d), pour deux ordinateurs.
+L’app se télécharge gratuitement. Cinq genres et la musique pour dormir sont complets sans payer, les quinze autres jouent une boucle d’essai. **Mubbset Plus** ouvre tout. Il est inclus dans tout niveau payant sur [Boosty](https://boosty.to/popcorn2d) ou un abonnement mensuel sur [Ko-fi](https://ko-fi.com/popcorn2d), pour deux ordinateurs.
 
 |   | Gratuit | Plus |
 |---|:---:|:---:|
-| House, techno, lo-fi, ambient et trap : tout est inclus | ✅ | ✅ |
+| House, techno, lo-fi, ambient, trap et la musique pour dormir : tout est inclus | ✅ | ✅ |
 | Les 15 autres genres : régénérer, modifier, exporter | une boucle d’essai | ✅ |
 
 ## Puis-je utiliser la musique ?
@@ -78,7 +78,7 @@ Oui, dans vos vidéos, jeux et enregistrements, même payants. Nous ne demandons
 
 | | |
 |---|---|
-| <img src="docs/fr/edit.png" alt="La grille avec les notes de chaque piste"> | <img src="docs/fr/dark.png" alt="Thème sombre"> |
+| <img src="docs/fr/edit.webp" alt="La grille avec les notes de chaque piste"> | <img src="docs/fr/dark.webp" alt="Thème sombre"> |
 | La grille avec les notes de chaque piste | Thème sombre |
 
 <a name="download"></a>
