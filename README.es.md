@@ -38,7 +38,8 @@ Pulsa el disco y **Mubbset** empieza a componer. Escribe batería, bajo, acordes
 | 🗣️ **Cantar sobre el ritmo** | Canta o rapea sobre tu ritmo y llévate una pista o un vídeo con tu propia voz. Con auriculares queda más limpio, pero sin ellos la música de los altavoces se quita de la grabación. También puede afinar las notas y convertir una sola grabación en dos voces o en un coro |
 | 🥁 **Toca encima** | Cinco percusiones u ocho notas bajo tus dedos, encima de la música, y todas encajan con el ritmo. Pulsa «Grabar», y lo que toques se queda en él, a compás |
 | 💿 **El disco es el ritmo** | Ves cada golpe antes de oírlo. Arrastra el disco de lado para filtrar, pulsa Despegue para la subida |
-| 🌙 **DJ set** | Pasa de un género a otro, o se queda en uno, todo el tiempo que quieras. También hay temporizador |
+| 🌙 **DJ set** | Pasa de un género a otro, o se queda en uno, todo el tiempo que quieras |
+| ⏲️ **Temporizador** | La música baja poco a poco y se apaga sola: en 15 minutos, en dos horas o hasta en diez |
 | 🏃 **Música para cada actividad** | Elige trabajo, descanso, deporte, fiesta, viaje o sueño y la música seguirá sola. El deporte va ganando fuerza. Para dormir hay una música propia, sin batería, con sonidos largos y suaves y olas o lluvia; se va apagando y se detiene en una hora. El trabajo puede tener pausas: cada 25 minutos la música se calma durante 5 |
 | ⏱️ **Intervalos para entrenar** | 20/10, 30/30, 40/20 o 60/30 segundos. La música golpea justo cuando toca esforzarse y se calma en el descanso, y la cuenta atrás se ve desde el suelo |
 | 👟 **Música a tu paso** | Elige el ritmo, de un paseo a una carrera rápida, o márcalo con el dedo, y cada paso caerá en la música. Los temas cambian, tu ritmo se mantiene. También funciona con los intervalos |

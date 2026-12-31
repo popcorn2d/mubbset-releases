@@ -38,7 +38,8 @@ Aperte o disco e o **Mubbset** começa a compor. Ele escreve bateria, baixo, aco
 | 🗣️ **Cantar sobre a batida** | Cante ou faça um rap sobre a sua batida e leve uma faixa ou um vídeo com a sua própria voz. Com fones fica mais limpo, mas sem eles a música das caixas de som é retirada da gravação. Dá também para afinar as notas e transformar uma gravação em duas vozes ou em um coro |
 | 🥁 **Toque junto** | Cinco peças de bateria ou oito notas sob os seus dedos, por cima da música, e todas combinam com a batida. Aperte “Gravar”, e o que você tocar fica na batida, no ritmo |
 | 💿 **O disco é a batida** | Você vê cada batida antes de ouvir. Arraste o disco para o lado para filtrar, aperte Decolagem para a subida |
-| 🌙 **DJ set** | Passa de um gênero a outro, ou fica em um só, pelo tempo que você quiser. Também há um timer |
+| 🌙 **DJ set** | Passa de um gênero a outro, ou fica em um só, pelo tempo que você quiser |
+| ⏲️ **Timer** | A música some aos poucos e desliga sozinha: em 15 minutos, em duas horas ou em até dez |
 | 🏃 **Música para cada atividade** | Escolha trabalho, descanso, esporte, festa, estrada ou sono, e a música segue sozinha. No esporte ela ganha força aos poucos. Para dormir há uma música própria, sem bateria, com sons longos e suaves e ondas ou chuva; ela vai baixando e para depois de uma hora. O trabalho pode ter pausas: a cada 25 minutos a música se acalma por 5 |
 | ⏱️ **Intervalos para treinar** | 20/10, 30/30, 40/20 ou 60/30 segundos. A música bate exatamente na hora do esforço e se acalma no descanso, e a contagem na tela dá para ver do chão |
 | 👟 **Música no seu passo** | Escolha o ritmo, da caminhada à corrida rápida, ou marque o seu com o dedo, e cada passo cai na batida. As batidas mudam, o ritmo fica. Funciona também com os intervalos |

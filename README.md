@@ -38,7 +38,8 @@ Press the disc and **Mubbset** starts composing. It writes drums, bass, chords a
 | 🗣️ **Sing over the beat** | Sing or rap over your beat and save a track or a video with your own voice. Headphones sound cleaner, but without them the music from the speakers is taken out of the recording. It can also nudge your notes into tune and turn one recording into two voices or a choir |
 | 🥁 **Play along** | Five drums or eight notes under your fingers, right over the music, and every note fits the beat. Press Record, and your part stays in the beat, in rhythm |
 | 💿 **The disc is the beat** | You see every hit before it sounds. Drag the disc sideways for a filter sweep, press Lift-off for a build-up |
-| 🌙 **DJ set** | Moves from genre to genre, or stays in one, for as long as you like. There is a sleep timer too |
+| 🌙 **DJ set** | Moves from genre to genre, or stays in one, for as long as you like |
+| ⏲️ **Timer** | The music fades out gently and turns itself off: in 15 minutes, in two hours, or in up to ten |
 | 🏃 **Music for what you do** | Pick work, rest, sport, a party, the road or sleep, and the music keeps going by itself. Sport builds up step by step. Sleep has its own music with no drums, only long soft sounds and surf or rain; it gets quieter and stops after an hour. Work can have breaks: every 25 minutes the music turns calm for 5 |
 | ⏱️ **Workout intervals** | 20/10, 30/30, 40/20 or 60/30 seconds. The music hits exactly when it is time to push and goes calm while you rest, and the countdown is big enough to read from the floor |
 | 👟 **In step with your run** | Pick a pace from an easy walk to a fast run, or tap your own with a finger, and every step lands on the beat. The beats change, the pace stays. Works together with intervals |
