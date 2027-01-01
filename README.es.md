@@ -50,6 +50,7 @@ Pulsa el disco y **Mubbset** empieza a componer. Escribe batería, bajo, acordes
 | 🖼️ **Portada** | Una imagen de 4000 por 4000 con el disco de tu ritmo para servicios de música y publicaciones, con nuestro logo o sin él, con el dibujo del ritmo o con tu foto |
 | 🧪 **Mezcla dos ritmos** | La batería y el bajo se quedan del ritmo que suena; la melodía y los acordes vienen de uno guardado |
 | ⏯️ **Suena de fondo** | Cierra la ventana y sigue desde la bandeja. Las teclas multimedia del teclado y los auriculares reproducen, pausan y saltan |
+| 🏝️ **Junto a la cámara del MacBook** | En los MacBook con muesca, el disco sigue girando junto a la cámara cuando la ventana no está a la vista. Pasa el ratón por encima para dar me gusta, pausar o saltar. Se desactiva en Ajustes |
 | 👥 **Escuchar juntos** | Envía un enlace y tu amigo oirá la misma música que tú en el mismo segundo, esté donde esté. Cuando cambia tu ritmo, cambia también el suyo, y los intervalos de entrenamiento van a la vez |
 | ✍️ **Con tu nombre** | Escribe tu nombre o apodo una vez y aparecerá en tus vídeos, en tus portadas y como artista en tus MP3. En el vídeo también cabe una frase tuya |
 | 🔗 **Comparte un ritmo** | Envía un enlace por cualquier chat. Tu amigo lo abre en Mubbset y oye el mismo ritmo con tus cambios |

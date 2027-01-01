@@ -50,6 +50,7 @@ Drück auf die Scheibe, und **Mubbset** beginnt zu komponieren. Es schreibt Drum
 | 🖼️ **Coverbild** | Ein Bild mit 4000 mal 4000 Pixeln und der Scheibe deines Beats, für Musikdienste und Posts, mit unserem Logo oder ohne, mit dem Muster des Beats oder deinem Foto |
 | 🧪 **Zwei Beats mischen** | Schlagzeug und Bass bleiben vom laufenden Beat, Melodie und Akkorde kommen von einem gespeicherten |
 | ⏯️ **Läuft im Hintergrund** | Schließ das Fenster, und die Musik läuft im Infobereich weiter. Medientasten an Tastatur und Kopfhörer starten, pausieren und springen weiter |
+| 🏝️ **Neben der Kamera am MacBook** | Auf MacBooks mit Notch dreht sich die Scheibe neben der Kamera weiter, solange das Fenster nicht zu sehen ist. Zeig mit der Maus darauf: Herz, Pause, Weiter. Abschalten geht in den Einstellungen |
 | 👥 **Zusammen hören** | Schick einen Link, und deine Freunde hören dieselbe Musik wie du, in derselben Sekunde, egal wo sie sind. Wechselt dein Beat, wechselt er auch bei ihnen, und Trainingsintervalle laufen im Gleichschritt |
 | ✍️ **Mit deinem Namen** | Trag deinen Namen oder Spitznamen einmal ein, und er steht in deinen Videos, auf deinen Covern und als Interpret in deinen MP3s. Auch eine eigene Zeile passt ins Video |
 | 🔗 **Beat teilen** | Schick einen Link in einem beliebigen Chat. Wer ihn in Mubbset öffnet, hört denselben Beat mit deinen Änderungen |

@@ -50,6 +50,7 @@ Appuyez sur le disque et **Mubbset** se met à composer. Il écrit la batterie, 
 | 🖼️ **Pochette** | Une image de 4000 sur 4000 avec le disque de votre beat, pour les services de musique et vos publications, avec notre logo ou sans, avec le motif du beat ou votre photo |
 | 🧪 **Mélanger deux beats** | La batterie et la basse restent celles du beat en cours, la mélodie et les accords viennent d’un beat enregistré |
 | ⏯️ **Joue en arrière-plan** | Fermez la fenêtre, la musique continue depuis la zone de notification. Les touches multimédia du clavier et du casque lancent, mettent en pause et passent au suivant |
+| 🏝️ **À côté de la caméra du MacBook** | Sur les MacBook à encoche, le disque continue de tourner à côté de la caméra quand la fenêtre n’est pas visible. Survolez-le pour aimer, mettre en pause ou passer au suivant. Cela se désactive dans les réglages |
 | 👥 **Écouter ensemble** | Envoyez un lien, et votre ami entend la même musique que vous à la même seconde, où qu’il soit. Quand votre beat change, le sien change aussi, et les intervalles d’entraînement avancent ensemble |
 | ✍️ **À votre nom** | Saisissez une fois votre nom ou pseudo : il figure dans vos vidéos, sur vos pochettes et comme artiste dans vos MP3. La vidéo peut aussi porter votre propre phrase |
 | 🔗 **Partager un beat** | Envoyez un lien dans n’importe quel chat. Un ami l’ouvre dans Mubbset et entend le même beat avec vos retouches |
