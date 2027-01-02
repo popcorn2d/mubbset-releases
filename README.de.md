@@ -6,7 +6,7 @@
 
 # Mubbset
 
-**Eine endlose Beat-Maschine für Windows und macOS**
+**Eine endlose Beat-Maschine für Windows, macOS, iPhone und iPad**
 
 20 Genres, eine Groovebox zum Bearbeiten und ein DJ-Set ohne Ende. Jeder Beat entsteht auf deinem Computer, ganz ohne Konto.
 
@@ -91,9 +91,12 @@ Ja, in deinen Videos, Spielen und Aufnahmen, auch in bezahlten. Lizenzgebühren 
 <p align="center">
   <a href="https://github.com/popcorn2d/mubbset-releases/releases/latest/download/Mubbset-Windows-x64-Setup.exe"><img src="docs/cards/de/windows.svg" width="340" alt="Windows: Windows 10 und 11, 64 Bit"></a>
   <a href="https://github.com/popcorn2d/mubbset-releases/releases/latest/download/Mubbset-macOS.dmg"><img src="docs/cards/de/macos.svg" width="340" alt="macOS ab 12.3, Apple-Chip und Intel"></a>
+  <a href="https://apps.apple.com/app/id6852570488"><img src="docs/cards/de/phone.svg" width="340" alt="iPhone und iPad: ab iOS 18"></a>
 </p>
 
 Klick auf dein System. Der Link führt immer zur neuesten Version. Ältere Versionen und Prüfsummen findest du unter [Releases](https://github.com/popcorn2d/mubbset-releases/releases).
+
+Die App für iPhone und iPad gibt es kostenlos im [App Store](https://apps.apple.com/app/id6852570488). Neues kommt dort etwas später an als auf dem Computer.
 
 ### Erster Start
 

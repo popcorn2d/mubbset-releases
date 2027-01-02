@@ -6,7 +6,7 @@
 
 # Mubbset
 
-**Бесконечная бит-машина для Windows и macOS**
+**Бесконечная бит-машина для Windows, macOS, iPhone и iPad**
 
 20 жанров, грувбокс, где можно поправить каждую ноту, и диджей-сет без конца. Музыка сочиняется прямо на вашем компьютере, без регистрации.
 
@@ -91,9 +91,12 @@
 <p align="center">
   <a href="https://github.com/popcorn2d/mubbset-releases/releases/latest/download/Mubbset-Windows-x64-Setup.exe"><img src="docs/cards/ru/windows.svg" width="340" alt="Windows: Windows 10 и 11, 64 бита"></a>
   <a href="https://github.com/popcorn2d/mubbset-releases/releases/latest/download/Mubbset-macOS.dmg"><img src="docs/cards/ru/macos.svg" width="340" alt="macOS 12.3 и новее, чип Apple и Intel"></a>
+  <a href="https://apps.apple.com/app/id6852570488"><img src="docs/cards/ru/phone.svg" width="340" alt="iPhone и iPad: iOS 18 и новее"></a>
 </p>
 
 Нажмите на свою систему. Ссылка всегда ведёт на последнюю версию. Прошлые версии и контрольные суммы лежат в [релизах](https://github.com/popcorn2d/mubbset-releases/releases).
+
+Приложение для iPhone и iPad бесплатно лежит в [App Store](https://apps.apple.com/app/id6852570488). Новое приходит туда чуть позже, чем на компьютер.
 
 ### Первый запуск
 

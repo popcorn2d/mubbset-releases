@@ -6,7 +6,7 @@
 
 # Mubbset
 
-**Una máquina de ritmos sin fin para Windows y macOS**
+**Una máquina de ritmos sin fin para Windows, macOS, iPhone y iPad**
 
 20 géneros, una groovebox que puedes editar y un DJ set que nunca termina. Cada ritmo se compone en tu ordenador, sin crear una cuenta.
 
@@ -90,10 +90,13 @@ Sí, en tus vídeos, juegos y grabaciones, también en los de pago. No pedimos r
 
 <p align="center">
   <a href="https://github.com/popcorn2d/mubbset-releases/releases/latest/download/Mubbset-Windows-x64-Setup.exe"><img src="docs/cards/es/windows.svg" width="340" alt="Windows: Windows 10 y 11, 64 bits"></a>
-  <a href="https://github.com/popcorn2d/mubbset-releases/releases/latest/download/Mubbset-macOS.dmg"><img src="docs/cards/es/macos.svg" width="340" alt="macOS 12.3 o posterior, Apple silicon e Intel"></a>
+  <a href="https://github.com/popcorn2d/mubbset-releases/releases/latest/download/Mubbset-macOS.dmg"><img src="docs/cards/es/macos.svg" width="340" alt="macOS 12.3 o posterior, Apple e Intel"></a>
+  <a href="https://apps.apple.com/app/id6852570488"><img src="docs/cards/es/phone.svg" width="340" alt="iPhone y iPad: iOS 18 o posterior"></a>
 </p>
 
 Haz clic en tu sistema. El enlace siempre lleva a la última versión. Las versiones anteriores y las sumas de verificación están en [releases](https://github.com/popcorn2d/mubbset-releases/releases).
+
+La app para iPhone y iPad es gratis en el [App Store](https://apps.apple.com/app/id6852570488). Las novedades llegan allí un poco más tarde que al ordenador.
 
 ### Primer inicio
 
