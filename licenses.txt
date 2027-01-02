@@ -7,6 +7,19 @@ Magenta RealTime 2, Copyright 2026 Google LLC. Code: Apache License 2.0. Model w
 https://creativecommons.org/licenses/by/4.0/ . Source: https://github.com/magenta/magenta-realtime
 uv, Copyright Astral Software Inc.: Apache License 2.0 or MIT. Source: https://github.com/astral-sh/uv
 
+Optional speech packs for the "Say it" button, downloaded separately at the user's request and not included in the installer:
+Vosk small models, Copyright Alpha Cephei Inc.: Apache License 2.0. Source: https://alphacephei.com/vosk/models
+
+The speech recognizer (src/speech/vosk.js and vosk.wasm) is taken from @lichess-org/vosk-browser 0.0.3 (Apache License 2.0,
+https://github.com/lichess-org/vosk-browser) with the unused parts of the script removed. It contains Vosk (Apache License 2.0,
+https://github.com/alphacep/vosk-api), Kaldi (Apache License 2.0, https://github.com/alphacep/kaldi), OpenFst (Apache License 2.0,
+https://www.openfst.org), CLAPACK and libarchive (BSD, texts below), zlib (zlib license, text below)
+and the Emscripten runtime (MIT, https://github.com/emscripten-core/emscripten) with musl inside (MIT, text below).
+
+The file renderer (src/graph/wasm.js) is our own code compiled to WebAssembly together with parts of:
+wasi-libc (CC0-1.0, Apache-2.0 or MIT, https://github.com/WebAssembly/wasi-libc) with musl inside (MIT, text below),
+and libc++ of the LLVM Project (Apache License 2.0 with LLVM Exceptions, https://libcxx.llvm.org).
+
 Components under MPL-2.0 are used unmodified, their source code is at the addresses listed.
 
 
@@ -37,8 +50,6 @@ constant_time_eq 0.6.2: CC0-1.0 OR MIT-0 OR Apache-2.0. https://codeberg.org/ces
 cookie 0.18.4: MIT OR Apache-2.0. https://github.com/SergioBenitez/cookie-rs
 core-foundation 0.10.1: MIT OR Apache-2.0. https://github.com/servo/core-foundation-rs
 core-foundation-sys 0.8.7: MIT OR Apache-2.0. https://github.com/servo/core-foundation-rs
-core-graphics 0.25.0: MIT OR Apache-2.0. https://github.com/servo/core-foundation-rs
-core-graphics-types 0.2.0: MIT OR Apache-2.0. https://github.com/servo/core-foundation-rs
 cpufeatures 0.3.2: MIT OR Apache-2.0. https://github.com/RustCrypto/utils
 crc32fast 1.5.6: MIT OR Apache-2.0. https://github.com/srijs/rust-crc32fast
 crossbeam-channel 0.5.17: MIT OR Apache-2.0. https://github.com/crossbeam-rs/crossbeam
@@ -78,9 +89,6 @@ filetime 0.2.30: MIT/Apache-2.0. https://github.com/alexcrichton/filetime
 flate2 1.1.11: MIT OR Apache-2.0. https://github.com/rust-lang/flate2-rs
 fnv 1.0.7: Apache-2.0 / MIT. https://github.com/servo/rust-fnv
 foldhash 0.2.0: Zlib. https://github.com/orlp/foldhash
-foreign-types 0.5.0: MIT/Apache-2.0. https://github.com/sfackler/foreign-types
-foreign-types-macros 0.2.4: MIT/Apache-2.0. https://github.com/sfackler/foreign-types
-foreign-types-shared 0.3.1: MIT/Apache-2.0. https://github.com/sfackler/foreign-types
 form_urlencoded 1.2.3: MIT OR Apache-2.0. https://github.com/servo/rust-url
 fs4 1.1.1: MIT OR Apache-2.0. https://github.com/al8n/fs4
 futures-channel 0.3.34: MIT OR Apache-2.0. https://github.com/rust-lang/futures-rs
@@ -147,11 +155,13 @@ objc2 0.6.5: MIT. https://github.com/madsmtm/objc2
 objc2-app-kit 0.3.2: Zlib OR Apache-2.0 OR MIT. https://github.com/madsmtm/objc2
 objc2-core-foundation 0.3.2: Zlib OR Apache-2.0 OR MIT. https://github.com/madsmtm/objc2
 objc2-core-graphics 0.3.2: Zlib OR Apache-2.0 OR MIT. https://github.com/madsmtm/objc2
+objc2-core-video 0.3.2: Zlib OR Apache-2.0 OR MIT. https://github.com/madsmtm/objc2
 objc2-encode 4.1.0: MIT. https://github.com/madsmtm/objc2
 objc2-exception-helper 0.1.1: Zlib OR Apache-2.0 OR MIT. https://github.com/madsmtm/objc2
 objc2-foundation 0.3.2: MIT. https://github.com/madsmtm/objc2
 objc2-io-kit 0.3.2: Zlib OR Apache-2.0 OR MIT. https://github.com/madsmtm/objc2
 objc2-io-surface 0.3.2: Zlib OR Apache-2.0 OR MIT. https://github.com/madsmtm/objc2
+objc2-media-player 0.3.2: Zlib OR Apache-2.0 OR MIT. https://github.com/madsmtm/objc2
 objc2-osa-kit 0.3.2: Zlib OR Apache-2.0 OR MIT. https://github.com/madsmtm/objc2
 objc2-quartz-core 0.3.2: Zlib OR Apache-2.0 OR MIT. https://github.com/madsmtm/objc2
 objc2-uniform-type-identifiers 0.3.2: Zlib OR Apache-2.0 OR MIT. https://github.com/madsmtm/objc2
@@ -229,7 +239,7 @@ synstructure 0.14.0: MIT. https://github.com/mystor/synstructure
 sysinfo 0.40.5: MIT. https://github.com/GuillaumeGomez/sysinfo
 system-configuration 0.8.0: MIT OR Apache-2.0. https://github.com/mullvad/system-configuration-rs
 system-configuration-sys 0.6.0: MIT OR Apache-2.0. https://github.com/mullvad/system-configuration-rs
-tao 0.38.0: Apache-2.0. https://github.com/tauri-apps/tao
+tao 0.38.1: Apache-2.0. https://github.com/tauri-apps/tao
 tar 0.4.47: MIT OR Apache-2.0. https://github.com/composefs/tar-rs
 tauri 2.13.1: Apache-2.0 OR MIT. https://github.com/tauri-apps/tauri
 tauri-codegen 2.8.1: Apache-2.0 OR MIT. https://github.com/tauri-apps/tauri
@@ -304,12 +314,15 @@ windows-result 0.4.1: MIT OR Apache-2.0. https://github.com/microsoft/windows-rs
 windows-strings 0.101.0: MIT OR Apache-2.0. https://github.com/microsoft/windows-rs
 windows-strings 0.5.1: MIT OR Apache-2.0. https://github.com/microsoft/windows-rs
 windows-sys 0.101.0: MIT OR Apache-2.0. https://github.com/microsoft/windows-rs
+windows-sys 0.52.0: MIT OR Apache-2.0. https://github.com/microsoft/windows-rs
 windows-sys 0.61.2: MIT OR Apache-2.0. https://github.com/microsoft/windows-rs
+windows-targets 0.52.6: MIT OR Apache-2.0. https://github.com/microsoft/windows-rs
 windows-threading 0.2.1: MIT OR Apache-2.0. https://github.com/microsoft/windows-rs
 windows-version 0.1.7: MIT OR Apache-2.0. https://github.com/microsoft/windows-rs
+windows_x86_64_msvc 0.52.6: MIT OR Apache-2.0. https://github.com/microsoft/windows-rs
 winnow 1.0.5: MIT. https://github.com/winnow-rs/winnow
 writeable 0.6.4: Unicode-3.0. https://github.com/unicode-org/icu4x
-wry 0.58.2: Apache-2.0 OR MIT. https://github.com/tauri-apps/wry
+wry 0.58.3: Apache-2.0 OR MIT. https://github.com/tauri-apps/wry
 xattr 1.7.0: MIT OR Apache-2.0. https://github.com/Stebalien/xattr
 yoke 0.8.4: Unicode-3.0. https://github.com/unicode-org/icu4x
 yoke-derive 0.8.4: Unicode-3.0. https://github.com/unicode-org/icu4x
@@ -801,7 +814,7 @@ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
 END OF TERMS AND CONDITIONS
 
 ==============================================================================
-atomic-waker, base64, bitflags, camino, cfg-if, core-foundation, core-foundation-sys, core-graphics, core-graphics-types, crossbeam-channel, crossbeam-utils, curve25519-dalek-derive, displaydoc, equivalent, errno, fastrand, filetime, flate2, fnv, form_urlencoded, fs4, glob, hashbrown, heck, html5ever, httparse, hyper-rustls, idna, idna_adapter, indexmap, keyboard-types, lock_api, log, markup5ever, mime, muda, once_cell, parking_lot, parking_lot_core, percent-encoding, png, regex, regex-automata, regex-syntax, rustix, rustls, scopeguard, security-framework, security-framework-sys, serde_with, serde_with_macros, servo_arc, smallvec, socket2, stable_deref_trait, string_cache, system-configuration, system-configuration-sys, tar, tempfile, tendril, tray-icon, unicode-segmentation, url, uuid, web_atoms, window-vibrancy, wry, xattr
+atomic-waker, base64, bitflags, camino, cfg-if, core-foundation, core-foundation-sys, crossbeam-channel, crossbeam-utils, curve25519-dalek-derive, displaydoc, equivalent, errno, fastrand, filetime, flate2, fnv, form_urlencoded, fs4, glob, hashbrown, heck, html5ever, httparse, hyper-rustls, idna, idna_adapter, indexmap, keyboard-types, lock_api, log, markup5ever, mime, muda, once_cell, parking_lot, parking_lot_core, percent-encoding, png, regex, regex-automata, regex-syntax, rustix, rustls, scopeguard, security-framework, security-framework-sys, serde_with, serde_with_macros, servo_arc, smallvec, socket2, stable_deref_trait, string_cache, system-configuration, system-configuration-sys, tar, tempfile, tendril, tray-icon, unicode-segmentation, url, uuid, web_atoms, window-vibrancy, wry, xattr
 ==============================================================================
 Apache License
                         Version 2.0, January 2004
@@ -2116,7 +2129,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ==============================================================================
-core-foundation, core-foundation-sys, core-graphics, core-graphics-types, string_cache
+core-foundation, core-foundation-sys, string_cache
 ==============================================================================
 Copyright (c) 2012-2013 Mozilla Foundation
 
@@ -2145,16 +2158,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ==============================================================================
-core-graphics
-==============================================================================
-Licensed under the Apache License, Version 2.0 <LICENSE-APACHE or
-http://www.apache.org/licenses/LICENSE-2.0> or the MIT license
-<LICENSE-MIT or http://opensource.org/licenses/MIT>, at your
-option. All files in the project carrying such notice may not be
-copied, modified, or distributed except according to those terms.
-
-==============================================================================
-crc32fast, ctor, dpi, foreign-types, foreign-types-macros, foreign-types-shared, json-patch, tao, winapi
+crc32fast, ctor, dpi, json-patch, tao, winapi
 ==============================================================================
 Apache License
                            Version 2.0, January 2004
@@ -4898,29 +4902,6 @@ the following restrictions:
     misrepresented as being the original software.
 
 3. This notice may not be removed or altered from any source distribution.
-
-==============================================================================
-foreign-types, foreign-types-macros, foreign-types-shared
-==============================================================================
-Copyright (c) 2017 The foreign-types Developers
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
 
 ==============================================================================
 form_urlencoded
@@ -11298,7 +11279,7 @@ PackageDownloadLocation: git+ssh://github.com/tauri-apps/window-vibrancy.git
 Creator: Person: Daniel Thompson-Yvetot
 
 ==============================================================================
-windows, windows-collections, windows-core, windows-future, windows-implement, windows-interface, windows-link, windows-numerics, windows-registry, windows-result, windows-strings, windows-sys, windows-threading, windows-version
+windows, windows-collections, windows-core, windows-future, windows-implement, windows-interface, windows-link, windows-numerics, windows-registry, windows-result, windows-strings, windows-sys, windows-targets, windows-threading, windows-version, windows_x86_64_msvc
 ==============================================================================
 Apache License
                            Version 2.0, January 2004
@@ -11503,7 +11484,7 @@ Apache License
    limitations under the License.
 
 ==============================================================================
-windows, windows-collections, windows-core, windows-future, windows-implement, windows-interface, windows-link, windows-numerics, windows-registry, windows-result, windows-strings, windows-sys, windows-threading, windows-version
+windows, windows-collections, windows-core, windows-future, windows-implement, windows-interface, windows-link, windows-numerics, windows-registry, windows-result, windows-strings, windows-sys, windows-targets, windows-threading, windows-version, windows_x86_64_msvc
 ==============================================================================
 MIT License
 
@@ -11897,3 +11878,106 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
+
+==============================================================================
+musl
+==============================================================================
+Copyright (c) 2005-2019 Rich Felker, et al.
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+==============================================================================
+libarchive
+==============================================================================
+Copyright (c) 2003-2018 Tim Kientzle and the libarchive authors. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+1. Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE AUTHOR(S) ``AS IS'' AND ANY EXPRESS OR
+IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+IN NO EVENT SHALL THE AUTHOR(S) BE LIABLE FOR ANY DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+==============================================================================
+CLAPACK
+==============================================================================
+Copyright (c) 1992-2008 The University of Tennessee. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+- Redistributions of source code must retain the above copyright
+  notice, this list of conditions and the following disclaimer.
+
+- Redistributions in binary form must reproduce the above copyright
+  notice, this list of conditions and the following disclaimer listed
+  in this license in the documentation and/or other materials
+  provided with the distribution.
+
+- Neither the name of the copyright holders nor the names of its
+  contributors may be used to endorse or promote products derived from
+  this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+==============================================================================
+zlib
+==============================================================================
+Copyright (C) 1995-2022 Jean-loup Gailly and Mark Adler
+
+This software is provided 'as-is', without any express or implied
+warranty.  In no event will the authors be held liable for any damages
+arising from the use of this software.
+
+Permission is granted to anyone to use this software for any purpose,
+including commercial applications, and to alter it and redistribute it
+freely, subject to the following restrictions:
+
+1. The origin of this software must not be misrepresented; you must not
+   claim that you wrote the original software. If you use this software
+   in a product, an acknowledgment in the product documentation would be
+   appreciated but is not required.
+2. Altered source versions must be plainly marked as such, and must not be
+   misrepresented as being the original software.
+3. This notice may not be removed or altered from any source distribution.
